@@ -1,0 +1,35 @@
+[
+ {
+  "id": "t01",
+  "cat": "대통령",
+  "org": "대통령",
+  "time": "",
+  "title": "통상업무",
+  "place": "",
+  "rel": "",
+  "note": "",
+  "url": "https://www.news1.kr/politics/assembly/6369240"
+ },
+ {
+  "id": "t02",
+  "cat": "총리",
+  "org": "총리",
+  "time": "",
+  "title": "통상업무",
+  "place": "",
+  "rel": "",
+  "note": "",
+  "url": "https://www.news1.kr/politics/assembly/6369240"
+ },
+ {
+  "id": "t03",
+  "cat": "국회",
+  "org": "예결위",
+  "time": "",
+  "title": "소소위 — 미래대응기금·증액 협상 지속(처리시한 D-3)",
+  "place": "",
+  "rel": "정부 R&D",
+  "note": "30일 예결위 의결 목표, 법정 처리시한 12/2",
+  "url": "https://www.news1.kr/politics/assembly/6368609"
+ }
+]
