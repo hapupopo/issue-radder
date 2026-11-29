@@ -1,0 +1,101 @@
+[
+ {
+  "id": "t01",
+  "cat": "대통령",
+  "org": "대통령",
+  "time": "14:00",
+  "title": "마약범죄 전면전 범정부 전략회의 주재",
+  "place": "청와대 본관",
+  "rel": "",
+  "note": "현 정부 들어 첫 마약 관련 회의 직접 주재",
+  "url": "https://www.news1.kr/politics/president/6369702"
+ },
+ {
+  "id": "t02",
+  "cat": "총리",
+  "org": "총리",
+  "time": "18:30",
+  "title": "재외공관장 만찬간담회",
+  "place": "롯데호텔",
+  "rel": "",
+  "note": "",
+  "url": "https://www.newstong.co.kr/view3.aspx?seq=14848221"
+ },
+ {
+  "id": "t03",
+  "cat": "국회",
+  "org": "예결위",
+  "time": "10:00",
+  "title": "전체회의(잠정) — 2027년도 예산안 심사기한",
+  "place": "",
+  "rel": "정부 R&D",
+  "note": "미래대응기금(162.3조) 여야 대치, 12/1 본회의 없음·12/2 14:00 본회의",
+  "url": "https://www.news1.kr/politics/assembly/6369673"
+ },
+ {
+  "id": "t04",
+  "cat": "국회",
+  "org": "기후노동위",
+  "time": "14:00",
+  "title": "전체회의(기후부 장관·차관 출석)",
+  "place": "본관 622호",
+  "rel": "생분해·PHA",
+  "note": "기후부 소관(일회용품·바이오가스화)",
+  "url": "https://www.newstong.co.kr/view3.aspx?seq=14848221"
+ },
+ {
+  "id": "t05",
+  "cat": "국회",
+  "org": "재경위",
+  "time": "10:00",
+  "title": "조세소위(10:00, 본관 431호)·전체회의(14:00, 본관 430호)",
+  "place": "본관 431·430호",
+  "rel": "",
+  "note": "",
+  "url": "https://www.newstong.co.kr/view3.aspx?seq=14848221"
+ },
+ {
+  "id": "t06",
+  "cat": "국회",
+  "org": "교육위",
+  "time": "14:00",
+  "title": "법안심사소위",
+  "place": "본관 521호",
+  "rel": "",
+  "note": "",
+  "url": "https://www.newstong.co.kr/view3.aspx?seq=14848221"
+ },
+ {
+  "id": "t07",
+  "cat": "부처",
+  "org": "농식품부",
+  "time": "15:30",
+  "title": "장관, 고병원성 AI 방역 현장 점검",
+  "place": "포천",
+  "rel": "농식품부",
+  "note": "",
+  "url": "https://www.newstong.co.kr/view3.aspx?seq=14848221"
+ },
+ {
+  "id": "t08",
+  "cat": "부처",
+  "org": "농식품부",
+  "time": "",
+  "title": "aT·농식품부 2027 NEXT K-푸드 매칭 컨퍼런스",
+  "place": "성수 KT&G 상상플래닛",
+  "rel": "가공식품 수출",
+  "note": "외식·유통·콘텐츠·푸드테크 융합형 컨소시엄 매칭",
+  "url": "https://www.etoday.co.kr/news/view/2654253"
+ },
+ {
+  "id": "t09",
+  "cat": "부처",
+  "org": "농식품부",
+  "time": "",
+  "title": "CPTPP 관련 농업인 의견 청취(온라인)",
+  "place": "온라인",
+  "rel": "농식품 정책",
+  "note": "정부 연내 가입 신청 보류 보도",
+  "url": "https://www.etoday.co.kr/news/view/2654253"
+ }
+]
