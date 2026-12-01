@@ -1,0 +1,134 @@
+[
+ {
+  "id": "t01",
+  "cat": "대통령",
+  "org": "대통령",
+  "time": "10:00",
+  "title": "2026년 재외공관 업무보고",
+  "place": "청와대",
+  "rel": "",
+  "note": "",
+  "url": "https://www.news1.kr/politics/assembly/6372571"
+ },
+ {
+  "id": "t02",
+  "cat": "총리",
+  "org": "총리",
+  "time": "",
+  "title": "통상업무",
+  "place": "",
+  "rel": "",
+  "note": "",
+  "url": "https://www.news1.kr/politics/assembly/6372571"
+ },
+ {
+  "id": "t03",
+  "cat": "국회",
+  "org": "본회의",
+  "time": "14:00",
+  "title": "2027년도 예산안 법정 처리시한",
+  "place": "본회의장",
+  "rel": "정부 R&D",
+  "note": "여야 미래대응기금(162조) 이견, 12/2 07시 재협상 — 결렬 시 12/3 추가 소집 가능성",
+  "url": "https://news-s.kr/articles/L261202022203ca5d"
+ },
+ {
+  "id": "t04",
+  "cat": "국회",
+  "org": "농해수위",
+  "time": "10:00",
+  "title": "청원심사소위",
+  "place": "본관 504호",
+  "rel": "농식품 정책",
+  "note": "",
+  "url": "https://www.newspim.com/news/view/20261201001371"
+ },
+ {
+  "id": "t05",
+  "cat": "국회",
+  "org": "과방위",
+  "time": "09:30",
+  "title": "과학기술원자력우주항공 법안심사소위 / 10:30 전체회의(본관 627호)",
+  "place": "본관 628호",
+  "rel": "정부 R&D",
+  "note": "",
+  "url": "https://www.newspim.com/news/view/20261201001371"
+ },
+ {
+  "id": "t06",
+  "cat": "국회",
+  "org": "교육위",
+  "time": "11:00",
+  "title": "전체회의(교육부 출석)",
+  "place": "본관 522호",
+  "rel": "",
+  "note": "",
+  "url": "https://www.newspim.com/news/view/20261201001371"
+ },
+ {
+  "id": "t07",
+  "cat": "국회",
+  "org": "서삼석 의원 등",
+  "time": "09:30",
+  "title": "수산물 가격지표 개선 포럼",
+  "place": "의원회관 제11간담회실",
+  "rel": "김 수출",
+  "note": "농해수위원장 주최",
+  "url": "https://www.newspim.com/news/view/20261201001371"
+ },
+ {
+  "id": "t08",
+  "cat": "국회",
+  "org": "송옥주 의원 등",
+  "time": "14:00",
+  "title": "2026 축산포럼",
+  "place": "의원회관 제11간담회실",
+  "rel": "농식품 정책",
+  "note": "",
+  "url": "https://www.newspim.com/news/view/20261201001371"
+ },
+ {
+  "id": "t09",
+  "cat": "부처",
+  "org": "재경부",
+  "time": "08:00",
+  "title": "1차관, 물가관계차관회의 · 11월 소비자물가동향 발표(국가데이터처)",
+  "place": "",
+  "rel": "식품물가",
+  "note": "",
+  "url": "https://www.etoday.co.kr/news/view/2654253"
+ },
+ {
+  "id": "t10",
+  "cat": "부처",
+  "org": "농식품부",
+  "time": "",
+  "title": "농식품부·교육부 농어촌 유학 활성화 포럼",
+  "place": "",
+  "rel": "농식품 정책",
+  "note": "",
+  "url": "https://www.etoday.co.kr/news/view/2654253"
+ },
+ {
+  "id": "t11",
+  "cat": "부처",
+  "org": "공정위",
+  "time": "10:00",
+  "title": "위원장, 전원회의(심판정)",
+  "place": "",
+  "rel": "식품물가",
+  "note": "",
+  "url": "https://www.etoday.co.kr/news/view/2654253"
+ },
+ {
+  "id": "t12",
+  "cat": "부처",
+  "org": "해수부",
+  "time": "14:30",
+  "title": "차관, 방어 업계 어업인 간담회",
+  "place": "부산",
+  "rel": "해양수산",
+  "note": "",
+  "url": "https://www.etoday.co.kr/news/view/2654253"
+ }
+]
