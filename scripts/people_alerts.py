@@ -115,8 +115,9 @@ def dedup_key(kind, a, hit):
     if kind == '부고':
         m = re.search(r'([가-힣]{2,4})\s*(?:\(|씨|의원|전\s|前)', t)
         return '부고:' + (m.group(1) if m else squash(t)[:12])
-    day = a['ts'].astimezone(KST).strftime('%m%d')   # '[인사] 농림축산식품부'처럼 매번 같은 제목이 반복되므로 날짜 포함
-    return '인사:' + day + ':' + hit[0] + ':' + squash(re.sub(r'[^가-힣A-Za-z0-9]', '', t))[:14]
+    # 같은 부처 인사를 언론사마다 하루 이틀 걸쳐 '[인사] 산업통상부'로 따로 싣는 경우가 많아 기관+직급으로 48시간 묶음
+    lv = re.search(r'장관|차관|본부장|실장급|국장급|과장급|고위|임원|사장|대표', t)
+    return '인사:' + hit[0] + ':' + (lv.group(0) if lv else '일반')
 
 def send(text):
     for target in [x.strip() for x in chat.split(',') if x.strip()]:
@@ -149,17 +150,22 @@ def main():
     if not ok:
         sys.exit('구글 뉴스 검색을 읽지 못했습니다(접속 차단 여부 확인 필요).')
     now = datetime.now(timezone.utc)
-    new, keys = [], set()
+    new, keys = [], {}
     for a in sorted(items, key=lambda x: x['ts']):
         c = classify(a, orgs, names, excl, lawmaker)
         if not c or now - a['ts'] > timedelta(hours=MAX_AGE_H):
             continue
         kind, hit = c
         k = dedup_key(kind, a, hit)
-        recent = k in seen and seen[k] >= (now - timedelta(days=7)).isoformat()   # 같은 이름 부고는 7일만 묶음
-        if a['id'] in seen or recent or k in keys:
+        win = timedelta(days=7) if kind == '부고' else timedelta(hours=48)   # 같은 이름 부고 7일, 같은 기관·직급 인사 48시간
+        recent = (k in seen and seen[k] >= (now - win).isoformat()) or (k in keys and keys[k] >= a['ts'] - win)
+        if a['id'] in seen:
             continue
-        keys.add(k)
+        if recent:   # 이미 보낸 소식의 다른 언론사 기사 — 나중에 다시 나오지 않게 기록만
+            if not DRY:
+                seen[a['id']] = now.isoformat()
+            continue
+        keys[k] = a['ts']
         if not DRY:
             seen[a['id']] = seen[k] = now.isoformat()
         new.append((kind, a, hit))
