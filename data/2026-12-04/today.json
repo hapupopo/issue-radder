@@ -1,0 +1,79 @@
+[
+ {
+  "id": "t01",
+  "cat": "대통령",
+  "org": "대통령",
+  "time": "",
+  "title": "통상업무(공개 일정 없음)",
+  "place": "",
+  "rel": "",
+  "note": "",
+  "url": "https://www.newspim.com/news/view/20261203001423"
+ },
+ {
+  "id": "t02",
+  "cat": "총리",
+  "org": "총리",
+  "time": "13:00",
+  "title": "사랑의 열매 전달식",
+  "place": "정부서울청사",
+  "rel": "",
+  "note": "뉴스1은 13:30 표기",
+  "url": "https://www.newstong.co.kr/view3.aspx?seq=14860108"
+ },
+ {
+  "id": "t03",
+  "cat": "총리",
+  "org": "총리",
+  "time": "14:00",
+  "title": "공공누리집 UI/UX 위원회",
+  "place": "정부서울청사",
+  "rel": "",
+  "note": "",
+  "url": "https://www.newstong.co.kr/view3.aspx?seq=14860108"
+ },
+ {
+  "id": "t04",
+  "cat": "국회",
+  "org": "국회의장",
+  "time": "14:30",
+  "title": "이용철 신임 법무부장관 예방",
+  "place": "의장집무실",
+  "rel": "",
+  "note": "본회의·상임위 일정 없음",
+  "url": "https://www.newspim.com/news/view/20261203001383"
+ },
+ {
+  "id": "t05",
+  "cat": "부처",
+  "org": "농식품부",
+  "time": "09:30",
+  "title": "확대간부회의(세종) / 14:00 가축전염병 방역 현장 점검(음성)",
+  "place": "",
+  "rel": "농식품 정책",
+  "note": "",
+  "url": "https://www.newstong.co.kr/view3.aspx?seq=14860108"
+ },
+ {
+  "id": "t06",
+  "cat": "부처",
+  "org": "농식품부",
+  "time": "",
+  "title": "2026 농식품 벤처창업기업 간담회",
+  "place": "",
+  "rel": "정부 R&D",
+  "note": "",
+  "url": "https://www.etoday.co.kr/news/view/2654253"
+ },
+ {
+  "id": "t07",
+  "cat": "부처",
+  "org": "산업부",
+  "time": "10:00",
+  "title": "무역의날 행사",
+  "place": "코엑스",
+  "rel": "가공식품 수출",
+  "note": "",
+  "url": "https://www.newstong.co.kr/view3.aspx?seq=14860108"
+ }
+]
