@@ -1,0 +1,35 @@
+[
+ {
+  "id": "t01",
+  "cat": "대통령",
+  "org": "대통령",
+  "time": "",
+  "title": "통상업무(공개 일정 없음)",
+  "place": "",
+  "rel": "",
+  "note": "",
+  "url": "https://www.news1.kr/politics/assembly/6376958"
+ },
+ {
+  "id": "t02",
+  "cat": "총리",
+  "org": "총리",
+  "time": "",
+  "title": "통상업무(공개 일정 없음)",
+  "place": "",
+  "rel": "",
+  "note": "",
+  "url": "https://www.news1.kr/politics/assembly/6376958"
+ },
+ {
+  "id": "t03",
+  "cat": "국회",
+  "org": "국회",
+  "time": "",
+  "title": "본회의·상임위 일정 없음(토요일)",
+  "place": "",
+  "rel": "",
+  "note": "",
+  "url": "https://www.news1.kr/politics/assembly/6376961"
+ }
+]
