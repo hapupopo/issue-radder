@@ -1,0 +1,101 @@
+[
+ {
+  "id": "t01",
+  "cat": "대통령",
+  "org": "대통령",
+  "time": "09:00",
+  "title": "청와대 관저 첫 출근 행사",
+  "place": "청와대",
+  "rel": "",
+  "note": "",
+  "url": "https://www.newstong.co.kr/view3.aspx?seq=14864318"
+ },
+ {
+  "id": "t02",
+  "cat": "대통령",
+  "org": "대통령",
+  "time": "",
+  "title": "더불어민주당 4선 의원 초청 만찬(김민석 대표 등)",
+  "place": "청와대",
+  "rel": "",
+  "note": "시간 비공개",
+  "url": "https://www.etoday.co.kr/news/view/2656356"
+ },
+ {
+  "id": "t03",
+  "cat": "총리",
+  "org": "총리",
+  "time": "14:40",
+  "title": "한국경제인협회 '더하기 창업: 넥스트 스테이지'",
+  "place": "FKI타워 컨퍼런스센터",
+  "rel": "",
+  "note": "",
+  "url": "https://www.newstong.co.kr/view3.aspx?seq=14864318"
+ },
+ {
+  "id": "t04",
+  "cat": "총리",
+  "org": "총리",
+  "time": "16:30",
+  "title": "우주산업 경쟁력 강화 간담회",
+  "place": "정부서울청사",
+  "rel": "",
+  "note": "",
+  "url": "https://www.newstong.co.kr/view3.aspx?seq=14864318"
+ },
+ {
+  "id": "t05",
+  "cat": "국회",
+  "org": "국회의장",
+  "time": "09:00",
+  "title": "의장 주재 기관장 업무보고",
+  "place": "국회 접견실",
+  "rel": "",
+  "note": "",
+  "url": "https://www.newstong.co.kr/view3.aspx?seq=14864318"
+ },
+ {
+  "id": "t06",
+  "cat": "국회",
+  "org": "국회",
+  "time": "10:00",
+  "title": "기후환노위 기후에너지환경법안심사소위(기후부 2차관 출석)",
+  "place": "본관 622호",
+  "rel": "PHA·생분해",
+  "note": "기후부 소관 법안 심사",
+  "url": "https://www.newstong.co.kr/view3.aspx?seq=14864318"
+ },
+ {
+  "id": "t07",
+  "cat": "국회",
+  "org": "국회",
+  "time": "14:00",
+  "title": "과방위 전체회의",
+  "place": "본관 627호",
+  "rel": "정부 R&D",
+  "note": "",
+  "url": "https://www.newstong.co.kr/view3.aspx?seq=14864318"
+ },
+ {
+  "id": "t08",
+  "cat": "부처",
+  "org": "농식품부",
+  "time": "10:00",
+  "title": "장관, 농업분야 통상현안 대응 민관협의체 회의",
+  "place": "서울",
+  "rel": "농식품 정책",
+  "note": "CPTPP 등 통상현안",
+  "url": "https://www.etoday.co.kr/news/view/2657270"
+ },
+ {
+  "id": "t09",
+  "cat": "부처",
+  "org": "농식품부",
+  "time": "14:00",
+  "title": "장관, 국가관광전략회의",
+  "place": "인천",
+  "rel": "",
+  "note": "해수부 장관도 참석",
+  "url": "https://www.etoday.co.kr/news/view/2657270"
+ }
+]
