@@ -1,0 +1,90 @@
+[
+ {
+  "id": "t01",
+  "cat": "대통령",
+  "org": "대통령",
+  "time": "10:00",
+  "title": "제52회 국무회의",
+  "place": "청와대",
+  "rel": "",
+  "note": "",
+  "url": "https://www.newstong.co.kr/view3.aspx?seq=14866932"
+ },
+ {
+  "id": "t02",
+  "cat": "총리",
+  "org": "총리",
+  "time": "10:00",
+  "title": "국무회의",
+  "place": "청와대",
+  "rel": "",
+  "note": "",
+  "url": "https://www.newstong.co.kr/view3.aspx?seq=14866932"
+ },
+ {
+  "id": "t03",
+  "cat": "총리",
+  "org": "총리",
+  "time": "15:00",
+  "title": "제24차 국가통계위원회 본회의",
+  "place": "정부서울청사 별관",
+  "rel": "",
+  "note": "",
+  "url": "https://www.newstong.co.kr/view3.aspx?seq=14866932"
+ },
+ {
+  "id": "t04",
+  "cat": "국회",
+  "org": "국회",
+  "time": "10:00",
+  "title": "농해수위 농림축산식품법안심사소위",
+  "place": "본관 504호",
+  "rel": "농식품 정책",
+  "note": "농식품부 소관 법안 심사",
+  "url": "https://www.newspim.com/news/view/20261207001190"
+ },
+ {
+  "id": "t05",
+  "cat": "국회",
+  "org": "국회",
+  "time": "14:00",
+  "title": "서삼석 의원실 세미나 '기후위기 시대 한반도 식량안보를 위한 농업정책 방향'",
+  "place": "의원회관 제3세미나실",
+  "rel": "농식품 정책",
+  "note": "",
+  "url": "https://www.newspim.com/news/view/20261207001190"
+ },
+ {
+  "id": "t06",
+  "cat": "부처",
+  "org": "농식품부",
+  "time": "10:00",
+  "title": "2027 농림식품 R&D 합동설명회(정부안 1조90억원)",
+  "place": "aT센터 양재 5층",
+  "rel": "정부 R&D",
+  "note": "농기평 유튜브 생중계",
+  "url": "https://www.youngnong.co.kr/news/articleView.html?idxno=72354"
+ },
+ {
+  "id": "t07",
+  "cat": "부처",
+  "org": "농식품부",
+  "time": "14:30",
+  "title": "장관, 미래성장포럼",
+  "place": "서울",
+  "rel": "농식품 정책",
+  "note": "",
+  "url": "https://www.newstong.co.kr/view3.aspx?seq=14866932"
+ },
+ {
+  "id": "t08",
+  "cat": "부처",
+  "org": "농식품부",
+  "time": "17:00",
+  "title": "장관, 주라오스 대사 면담",
+  "place": "서울",
+  "rel": "",
+  "note": "",
+  "url": "https://www.newstong.co.kr/view3.aspx?seq=14866932"
+ }
+]
