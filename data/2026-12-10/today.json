@@ -1,0 +1,156 @@
+[
+ {
+  "id": "t01",
+  "cat": "대통령",
+  "org": "대통령",
+  "time": "10:00",
+  "title": "수석보좌관회의 주재",
+  "place": "청와대 본관",
+  "rel": "",
+  "note": "",
+  "url": "https://www.newstong.co.kr/view3.aspx?seq=14872472"
+ },
+ {
+  "id": "t02",
+  "cat": "대통령",
+  "org": "대통령",
+  "time": "19:00",
+  "title": "'대통령의 Y' 2회 공개",
+  "place": "유튜브",
+  "rel": "",
+  "note": "",
+  "url": "https://www.newstong.co.kr/view3.aspx?seq=14872472"
+ },
+ {
+  "id": "t03",
+  "cat": "총리",
+  "org": "총리",
+  "time": "10:00",
+  "title": "국가정책조정회의",
+  "place": "전북 익산(한국식품산업클러스터진흥원)",
+  "rel": "농식품 정책",
+  "note": "국가식품클러스터에서 개최 — 농식품부 차관·해수부 장관 참석",
+  "url": "https://www.newstong.co.kr/view3.aspx?seq=14872472"
+ },
+ {
+  "id": "t04",
+  "cat": "국회",
+  "org": "국회",
+  "time": "10:00",
+  "title": "농해수위 전체회의",
+  "place": "본관 501호",
+  "rel": "농식품 정책",
+  "note": "12월 임시국회 첫 상임위 — 농식품부 장관 출석",
+  "url": "https://www.newstong.co.kr/view3.aspx?seq=14872472"
+ },
+ {
+  "id": "t05",
+  "cat": "국회",
+  "org": "국회",
+  "time": "10:00",
+  "title": "외통위 전체회의 — 임웅순 외교부 장관 후보자 인사청문회",
+  "place": "본관 401호",
+  "rel": "",
+  "note": "",
+  "url": "https://www.newspim.com/news/view/20261210000025"
+ },
+ {
+  "id": "t06",
+  "cat": "국회",
+  "org": "국회",
+  "time": "10:00",
+  "title": "행안위 전체회의",
+  "place": "본관 445호",
+  "rel": "",
+  "note": "",
+  "url": "https://www.newstong.co.kr/view3.aspx?seq=14872472"
+ },
+ {
+  "id": "t07",
+  "cat": "국회",
+  "org": "국회",
+  "time": "14:00",
+  "title": "본회의(임시국회 첫 본회의, 예정) — 조희대 대법원장 탄핵소추안 표결 추진",
+  "place": "본회의장",
+  "rel": "",
+  "note": "개의 시각 미확정(14시 이후 전망)",
+  "url": "https://www.pressian.com/pages/articles/2026120916484889283"
+ },
+ {
+  "id": "t08",
+  "cat": "국회",
+  "org": "국회",
+  "time": "17:00",
+  "title": "국방위 전체회의",
+  "place": "본관 419호",
+  "rel": "",
+  "note": "",
+  "url": "https://www.newspim.com/news/view/20261210000025"
+ },
+ {
+  "id": "t09",
+  "cat": "부처",
+  "org": "농식품부",
+  "time": "10:00",
+  "title": "장관, 농해수위 전체회의 출석",
+  "place": "국회",
+  "rel": "농식품 정책",
+  "note": "",
+  "url": "https://www.newstong.co.kr/view3.aspx?seq=14872472"
+ },
+ {
+  "id": "t10",
+  "cat": "부처",
+  "org": "농식품부",
+  "time": "",
+  "title": "장관, 무주 농어촌 기본소득 지역 차담회 및 재해대비 현장 점검",
+  "place": "무주",
+  "rel": "",
+  "note": "",
+  "url": "https://www.etoday.co.kr/news/view/2657270"
+ },
+ {
+  "id": "t11",
+  "cat": "부처",
+  "org": "농식품부",
+  "time": "09:30",
+  "title": "차관, 국가정책조정회의",
+  "place": "익산",
+  "rel": "",
+  "note": "",
+  "url": "https://www.etoday.co.kr/news/view/2657270"
+ },
+ {
+  "id": "t12",
+  "cat": "부처",
+  "org": "농식품부",
+  "time": "",
+  "title": "2027년도 푸드테크 연구지원센터 구축 사업 대상지 선정 결과 발표",
+  "place": "",
+  "rel": "정부 R&D",
+  "note": "",
+  "url": "https://www.etoday.co.kr/news/view/2657270"
+ },
+ {
+  "id": "t13",
+  "cat": "부처",
+  "org": "농진청",
+  "time": "",
+  "title": "2026년도 농업과학기술 성과공유회",
+  "place": "",
+  "rel": "정부 R&D",
+  "note": "",
+  "url": "https://www.etoday.co.kr/news/view/2657270"
+ },
+ {
+  "id": "t14",
+  "cat": "부처",
+  "org": "재경부",
+  "time": "08:00",
+  "title": "확대거시경제금융회의",
+  "place": "은행회관",
+  "rel": "식품물가",
+  "note": "",
+  "url": "https://www.newstong.co.kr/view3.aspx?seq=14872472"
+ }
+]
