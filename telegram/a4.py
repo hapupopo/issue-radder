@@ -98,6 +98,74 @@ def is_past(r, day):
     return (r.get('date') or day) < day and any(w in (r.get('title') or '') for w in PREVIEW)
 
 
+# ── 카드뉴스·A4 정렬·배제 규칙(2026-12-13 KIM 요청) — 단어 목록은 config/card_rules.json ──
+def _rules():
+    p = ROOT / 'config' / 'card_rules.json'
+    return json.load(open(p, encoding='utf-8')) if p.exists() else {}
+
+
+RULES = _rules()
+_has = lambda t, ws: any(w in t for w in ws)
+
+
+def is_gossip(r):
+    """회장·오너일가 가십성 기사인지(2026-12-13 KIM: 이미지에서 배제). 판단 순서는 config/card_rules.json '_규칙' 참조.
+    제목에 오너 이름·오너 표현이 있을 때 ① 대통령·정부·국회 공식 행사면 남김 ② 승계·지분·상속·사생활 등 단어가 있으면 제외
+    ③ 비전·매출·투자·수출 등 사업 단어가 있으면 남김 ④ 그 밖의 오너 중심 기사(제사·근황·평판 등)는 제외.
+    오너 이름 없이 '회장'만 있으면 사생활·지배구조 단어가 함께 있을 때만 제외."""
+    t = (r.get('title') or r.get('head') or '')
+    owner = _has(t, RULES.get('owner_names', [])) or _has(t, RULES.get('owner_terms', []))
+    if not owner:
+        return '회장' in t and _has(t, RULES.get('gossip_words', []))
+    if _has(t, RULES.get('official_ctx', [])):
+        return False
+    if _has(t, RULES.get('gossip_words', [])):
+        return True
+    return not _has(t, RULES.get('business_ctx', []))
+
+
+def tier(r):
+    """정렬 순위: 0 = CJ(당사·그룹) 관련, 1 = 정부·국회 관련, 2 = 산업계 일반.
+    CJ 판단은 제목·요약 속 회사·브랜드 이름 또는 기사 분류(scope CJ·그룹). 'CJ제일제당' 키워드여도 본문에 당사가 없으면(CPTPP 등) CJ로 보지 않는다."""
+    t = (r.get('title') or '') + ' ' + (r.get('summary') or '')
+    if r.get('scope') in ('CJ', '그룹') or _has(t, RULES.get('cj_words', [])):
+        return 0
+    if r.get('keyword') in RULES.get('gov_keywords', []) or _has(t, RULES.get('gov_words', [])):
+        return 1
+    return 2
+
+
+def by_tier(rows):
+    """CJ → 정부 → 산업계 순으로 다시 세운다(같은 순위 안에서는 원래 순서 유지)."""
+    return sorted(rows, key=tier)
+
+
+def upcoming(D, day, today_rows, n_week, n_later=3):
+    """'향후일정'(2026-12-13 KIM): 이번 주(내일~6일 뒤) 주요일정 + 그 뒤 30일 안의 '확정된 중요 일정'.
+    이번 주 고르는 기준은 그대로(CJ관련·필수 → 국회 → 농식품부 → 기타 부처, 금일 일정·겹친 행사는 한 번만).
+    이번 주 뒤 일정은 cj·must·important 표시가 있고, 제목·설명에 '예정·검토·추진·전망·예상·공고 전' 같은 미확정 표현이 없으며
+    날짜가 YYYY-MM-DD 로 정해진 것만, 최대 n_later 건. 반환값 각 항목에 later=True 표시."""
+    x = d(day)
+    end = (x + dt.timedelta(days=6)).isoformat()
+    far = (x + dt.timedelta(days=RULES.get('upcoming_days', 30))).isoformat()
+    rows = [dict(r, who=r['org'], src='m') for r in D['ministry'] if day < (r.get('date') or '') <= far]
+    rows += [dict(r, who='국회', src='a') for r in D['assembly'] if day < (r.get('date') or '') <= far]
+    rows = [r for r in rows if len(r['date']) == 10 and not any(same_event(r['title'], t['title']) for t in today_rows)]
+    prio = lambda r: (0 if (r.get('cj') or r.get('must')) else 1 if r['src'] == 'a' else 2 if r['who'] == '농식품부' else 3)
+    unconf = RULES.get('unconfirmed_words', [])
+    later_ok = lambda r: ((r.get('cj') or r.get('must') or r.get('important')) and r.get('confirmed') is not False
+                          and not _has(' '.join(str(r.get(f) or '') for f in ('title', 'detail', 'note')), unconf))
+    sel = []
+    for r in sorted(rows, key=lambda r: (prio(r), r['date'], r.get('time') or '99')):
+        if any(p['date'] == r['date'] and same_event(p['title'], r['title']) for p in sel):
+            continue
+        sel.append(r)
+    later = [dict(r, later=True) for r in sel if r['date'] > end and later_ok(r)][:n_later]
+    week = [r for r in sel if r['date'] <= end][:max(0, n_week - len(later))]
+    key = lambda r: (r['date'], r.get('time') or '99')
+    return sorted(week, key=key) + sorted(later, key=key)
+
+
 def latest_day():
     return sorted(p.name for p in DATA.iterdir() if p.is_dir() and all((p / f'{f}.json').exists() for f in FILES))[-1]
 
@@ -117,7 +185,7 @@ def make(day):
     # 집중이슈는 시각이 없어 같은 기사(URL)의 기사 날짜·시각을 붙여 발행 기준을 판단한다
     nmap = {r['url']: r for r in D['news'] if r.get('url')}
     D['focus'] = [dict(r, date=nmap[r['url']]['date'], time=nmap[r['url']].get('time')) if r.get('url') in nmap else r for r in D['focus']]
-    focus = [r for r in D['focus'] if r.get('date') and in_window(r, day) and not is_past(r, day) and r.get('id') not in skip]
+    focus = [r for r in D['focus'] if r.get('date') and in_window(r, day) and not is_past(r, day) and not is_gossip(r) and r.get('id') not in skip]
     if not key:
         pick = diverse(sorted(focus, key=lambda r: (rank.get(r['signal'], 9), -d(r['date']).toordinal())), 1)[:3]
         key = [{'head': r['title'], 'body': cut(r.get('summary'), 60)} for r in pick]
@@ -129,30 +197,19 @@ def make(day):
     today = sorted(D['today'], key=tkey)[:12]
     s_today = ''.join(f'<tr><td class="t">{("<b>" + e(r["time"]) + "</b>") if r.get("time") else "종일"}</td><td><span class="who">{e(r["org"])}</span> {e(cut(r["title"], 48))}{(" (" + e(r["place"]) + ")") if r.get("place") else ""}</td></tr>' for r in today)
 
-    # 이번 주 주요 일정(내일~6일 뒤): 부처·국회 구분 없이 한 목록, 날짜순 (KIM 요청 2026-11-15)
-    # 이미지에는 이번 주(내일~6일 뒤) 일정만. 금일 일정에 나온 행사, 부처·국회에 겹쳐 실린 같은 행사는 한 번만.
-    end = (x + dt.timedelta(days=6)).isoformat()
-    wk = [dict(r, who=r['org'], src='m') for r in D['ministry'] if day < r['date'] <= end]
-    wk += [dict(r, who='국회', src='a') for r in D['assembly'] if day < r['date'] <= end]
-    wk = [r for r in wk if not any(same_event(r['title'], t['title']) for t in D['today'])]
-    # 우선순위: CJ그룹 관련·필수 → 국회 → 농식품부 → 그 외 부처 (같은 행사가 겹치면 앞 순위 것만 남김), 최대 10건
-    prio = lambda r: (0 if (r.get('cj') or r.get('must')) else 1 if r['src'] == 'a' else 2 if r['who'] == '농식품부' else 3)
-    pick = []
-    for r in sorted(wk, key=lambda r: (prio(r), r['date'], r.get('time') or '99')):
-        if not any(p['date'] == r['date'] and same_event(p['title'], r['title']) for p in pick):
-            pick.append(r)
-    wk = sorted(pick[:10], key=lambda r: (r['date'], r.get('time') or '99'))
-    s_wk = ''.join(f'<tr><td class="t"><b>{fmt(r["date"])}</b></td><td>{"<span class=cj>그룹사</span>" if r.get("cj") else ""}<span class="who">{e(r["who"])}</span> {e(cut(r["title"], 46))}{"<span class=must>필수</span>" if r.get("must") else ""}</td></tr>' for r in wk)
+    # 향후일정(2026-12-13 KIM): 이번 주 주요일정 + 이후 30일 안의 확정된 중요 일정(upcoming 참조), 최대 10건
+    wk = upcoming(D, day, D['today'], 10)
+    s_wk = ''.join(f'<tr><td class="t"><b>{fmt(r["date"])}</b></td><td>{"<span class=must>확정</span>" if r.get("later") else ""}{"<span class=cj>그룹사</span>" if r.get("cj") else ""}<span class="who">{e(r["who"])}</span> {e(cut(r["title"], 46))}{"<span class=must>필수</span>" if r.get("must") else ""}</td></tr>' for r in wk)
 
     # 집중이슈: 직전 발행 이후(월요일은 금요일 발행 이후·주말), 당일 조간 우선 → 유의·기회 우선
-    fx = diverse(sorted(focus, key=lambda r: (r['date'] != day, rank.get(r['signal'], 9), -d(r['date']).toordinal())), 2)[:6]
+    fx = by_tier(diverse(sorted(focus, key=lambda r: (r['date'] != day, rank.get(r['signal'], 9), -d(r['date']).toordinal())), 2)[:6])  # CJ→정부→산업계
     s_focus = ''.join(f'<div class="iss"><span class="tag {sig_cls.get(r["signal"], "o")}">{e(r["signal"])}</span><b>{e(cut(r["title"], 42))}</b><p>{e(cut(r.get("summary"), 80))}</p></div>' for r in fx)
 
     # 오늘 기사
     # 집중이슈·주요기사 통합(KIM 요청 2026-11-16): 위 집중이슈에 이미 나온 기사(같은 URL·제목)는 다시 싣지 않는다
     shown = {r.get('url') for r in fx} | {_norm(r['title']) for r in fx} | {_norm(k.get('head')) for k in key[:3]}
-    news = sorted([r for r in D['news'] if in_window(r, day) and r.get('id') not in skip and r.get('url') not in shown and _norm(r['title']) not in shown], key=lambda r: (r['date'] == day, r['date'] + (r.get('time') or '')), reverse=True)
-    news = prefer_major(news, 5)
+    news = sorted([r for r in D['news'] if in_window(r, day) and r.get('id') not in skip and not is_gossip(r) and r.get('url') not in shown and _norm(r['title']) not in shown], key=lambda r: (r['date'] == day, r['date'] + (r.get('time') or '')), reverse=True)
+    news = by_tier(prefer_major(news, 5))  # CJ→정부→산업계
     s_news = ''.join(f'<li>{e(cut(r["title"], 52))} <em>{e(r["outlet"])}</em></li>' for r in news) or '<li>오늘 기사 없음</li>'
 
     # 지원사업·R&D: 마감 남은 것 + 예정
@@ -175,7 +232,7 @@ def make(day):
 {f'<section class="key"><h2>오늘의 핵심</h2><ol>{s_key}</ol></section>' if s_key else ''}
 <div class="cols"><div class="col">
 {box('금일 정부·국회 일정', fmt(day), s_today)}
-{box('이번 주 주요 일정', '부처·국회 날짜순 · <span class="must">필수</span> 꼭 챙길 일정', s_wk)}
+{box('향후일정', '이번 주 + 확정된 중요 일정 · <span class="must">필수</span> 꼭 챙길 일정', s_wk)}
 </div><div class="col">
 {box('집중이슈', '유의 · 기회 · 관찰', s_focus, False)}
 {box('오늘의 주요 기사', '당일 조간 우선', '<ul class="news">' + s_news + '</ul>', False)}

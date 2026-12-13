@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """텔레그램용 '카드뉴스' 4장 HTML 생성 — A4 1장 대신 휴대폰에서 넘겨 보는 형태.
 
-카드 ① 오늘의 핵심 ② 오늘 주요일정 | 이번 주 주요일정 ③ 집중이슈 ④ 오늘의 주요기사 + 링크 안내
+카드 ① 오늘의 핵심 ② 오늘 주요일정 | 향후일정(이번 주 + 확정된 중요 일정) ③ 집중이슈 ④ 오늘의 주요기사 + 링크 안내
 항목 고르는 기준은 telegram/a4.py 와 같다(같은 데이터·같은 우선순위).
 출력: telegram/cards/card-1.html … card-4.html  (PNG 는 scripts/render_cards.js)
 사용: python3 telegram/cards.py [YYYY-MM-DD]
@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / 'telegram'))
 from build import DATA, SITE, d, fmt, load, in_window  # noqa: E402
-from a4 import e, cut, diverse, prefer_major, is_major, _norm, same_event, is_past, latest_day, WD  # noqa: E402
+from a4 import e, cut, diverse, prefer_major, is_major, _norm, same_event, is_past, latest_day, WD, is_gossip, by_tier, upcoming  # noqa: E402
 
 
 def label(kw):
@@ -30,23 +30,15 @@ def pick(day):
     key, skip = cfg.get('key', []), set(cfg.get('exclude', []))
     nmap = {r['url']: r for r in D['news'] if r.get('url')}
     D['focus'] = [dict(r, date=nmap[r['url']]['date'], time=nmap[r['url']].get('time')) if r.get('url') in nmap else r for r in D['focus']]
-    focus = [r for r in D['focus'] if r.get('date') and in_window(r, day) and not is_past(r, day) and r.get('id') not in skip]
+    focus = [r for r in D['focus'] if r.get('date') and in_window(r, day) and not is_past(r, day) and not is_gossip(r) and r.get('id') not in skip]
     if not key:
         key = [{'head': r['title'], 'body': cut(r.get('summary'), 60)} for r in diverse(sorted(focus, key=lambda r: (rank.get(r['signal'], 9), -d(r['date']).toordinal())), 1)[:3]]
 
     cat_rank = {'대통령': 0, '총리': 1, '국회': 2, '부처': 3}
     today = sorted(D['today'], key=lambda r: (cat_rank.get(r.get('cat'), 4), r.get('time') or '99:99'))
 
-    end = (x + dt.timedelta(days=6)).isoformat()
-    wk = [dict(r, who=r['org'], src='m') for r in D['ministry'] if day < r['date'] <= end]
-    wk += [dict(r, who='국회', src='a') for r in D['assembly'] if day < r['date'] <= end]
-    wk = [r for r in wk if not any(same_event(r['title'], t['title']) for t in D['today'])]
-    prio = lambda r: (0 if (r.get('cj') or r.get('must')) else 1 if r['src'] == 'a' else 2 if r['who'] == '농식품부' else 3)
-    sel = []
-    for r in sorted(wk, key=lambda r: (prio(r), r['date'], r.get('time') or '99')):
-        if not any(p['date'] == r['date'] and same_event(p['title'], r['title']) for p in sel):
-            sel.append(r)
-    wk = sorted(sel[:8], key=lambda r: (r['date'], r.get('time') or '99'))
+    # 향후일정(2026-12-13 KIM): 이번 주 주요일정 + 이후 30일 안의 확정된 중요 일정(최대 3건), 합계 8건
+    wk = upcoming(D, day, D['today'], 8)
 
     fx = diverse(sorted(focus, key=lambda r: (r['date'] != day, rank.get(r['signal'], 9), -d(r['date']).toordinal())), 2)
     # 주요매체 우선(2026-11-24 KIM): 출처가 주요매체인 집중이슈를 먼저, 모자라면 나머지로 채운다(순서는 원래 우선순위).
@@ -57,11 +49,12 @@ def pick(day):
         return m.group(1) if m else ''
     mj = [r for r in fx if is_major({'outlet': src(r)})]
     keep = mj[:5] + [r for r in fx if r not in mj][:max(0, 5 - len(mj))]
-    fx = [r for r in fx if r in keep]
+    # 정렬(2026-12-13 KIM): CJ(당사·그룹) 관련 → 정부·국회 관련 → 산업계. 회장·오너일가 가십성 기사는 위에서 이미 뺐다.
+    fx = by_tier([r for r in fx if r in keep])
     shown = {r.get('url') for r in fx} | {_norm(r['title']) for r in fx} | {_norm(k.get('head')) for k in key[:3]}
-    news = sorted([r for r in D['news'] if in_window(r, day) and r.get('id') not in skip and r.get('url') not in shown and _norm(r['title']) not in shown],
+    news = sorted([r for r in D['news'] if in_window(r, day) and r.get('id') not in skip and not is_gossip(r) and r.get('url') not in shown and _norm(r['title']) not in shown],
                   key=lambda r: (r['date'] == day, r['date'] + (r.get('time') or '')), reverse=True)
-    news = prefer_major(news, 6)
+    news = by_tier(prefer_major(news, 6))  # CJ → 정부 → 산업계
     return dict(key=key[:3], today=today, week=wk, focus=fx, news=news)
 
 
@@ -92,7 +85,7 @@ def make(day):
         for i, k in enumerate(P['key'])) + '</ol>'
     # 표지 아래: 다음 카드 안내(무엇이 몇 건 있는지)
     c1 += ('<div class="toc"><h2>이어서 보기</h2>'
-           f'<p><span>2</span>주요 일정 <em>오늘 {len(P["today"][:9])}건 · 이번 주 {len(P["week"])}건</em></p>'
+           f'<p><span>2</span>주요 일정 <em>오늘 {len(P["today"][:9])}건 · 향후 {len(P["week"])}건</em></p>'
            f'<p><span>3</span>집중이슈 <em>{len(P["focus"])}건</em></p>'
            f'<p><span>4</span>오늘의 주요기사 <em>{len(P["news"])}건</em></p></div>')
 
@@ -107,8 +100,15 @@ def make(day):
         return (f'<li><span class="t">{dd.month}/{dd.day}<small>{WD[dd.weekday()]}</small></span>'
                 f'<div>{"<span class=cj>그룹사</span>" if r.get("cj") else ""}{"<span class=must>필수</span>" if r.get("must") else ""}'
                 f'<span class="who">{e(r["who"])}</span>{e(cut(r["title"], 40))}</div></li>')
+    # '향후일정'(2026-12-13 KIM, 기존 '이번 주'): 이번 주 일정 뒤에 '이후 확정 일정' 구분선을 두고 확정된 중요 일정을 잇는다
+    wk_rows, sep = [], False
+    for r in P['week']:
+        if r.get('later') and not sep:
+            wk_rows.append('<li class="sep">이후 확정 일정</li>')
+            sep = True
+        wk_rows.append(wrow(r))
     c2 = (f'<div class="two"><section><h2>오늘</h2><ul class="sch">{"".join(trow(r) for r in P["today"][:9])}</ul></section>'
-          f'<section><h2>이번 주</h2><ul class="sch">{"".join(wrow(r) for r in P["week"]) or "<li>예정된 주요 일정 없음</li>"}</ul></section></div>')
+          f'<section><h2>향후일정</h2><ul class="sch">{"".join(wk_rows) or "<li>예정된 주요 일정 없음</li>"}</ul></section></div>')
 
     # ③ 집중이슈
     c3 = '<ul class="iss">' + ''.join(
@@ -166,6 +166,8 @@ body.dark{background:var(--navy);color:#fff}
 .sch em{display:block;font-style:normal;font-size:.78em;color:var(--mut)}
 .must,.cj{display:inline-block;font-size:.66em;font-weight:800;color:#fff;background:var(--warn);border-radius:6px;padding:0 .4em;margin-right:.35em;vertical-align:.15em}
 .cj{background:var(--cj)}
+.sch li.sep{display:block;font-size:.72em;font-weight:800;color:var(--warn);padding:.6em 0 .1em;border-top:2px dashed var(--accent)}
+.sch li.sep+li{border-top:0}
 /* 집중이슈 */
 .iss{list-style:none;display:flex;flex-direction:column;gap:.75em}
 .iss li{background:#fff;border:2px solid var(--line);border-radius:18px;padding:.6em .8em}
