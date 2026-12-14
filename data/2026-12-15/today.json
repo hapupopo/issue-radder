@@ -1,0 +1,123 @@
+[
+ {
+  "id": "t01",
+  "cat": "대통령",
+  "org": "대통령",
+  "time": "",
+  "title": "해외순방(12/13~19) — G20 정상회의 이틀째(미국 마이애미), 12/16~17 페루 공식방문",
+  "place": "미국 마이애미",
+  "rel": "",
+  "note": "",
+  "url": "https://www.newstong.co.kr/view3.aspx?seq=14882223"
+ },
+ {
+  "id": "t02",
+  "cat": "총리",
+  "org": "총리",
+  "time": "10:00",
+  "title": "국무회의",
+  "place": "정부서울청사",
+  "rel": "",
+  "note": "",
+  "url": "https://www.newstong.co.kr/view3.aspx?seq=14882223"
+ },
+ {
+  "id": "t03",
+  "cat": "총리",
+  "org": "총리",
+  "time": "11:20",
+  "title": "민생침해범죄 대응 유공자 포상 수여식",
+  "place": "정부서울청사",
+  "rel": "",
+  "note": "",
+  "url": "https://www.newstong.co.kr/view3.aspx?seq=14882223"
+ },
+ {
+  "id": "t04",
+  "cat": "총리",
+  "org": "총리",
+  "time": "15:00",
+  "title": "국제개발협력위원회 위촉식 및 회의",
+  "place": "정부서울청사",
+  "rel": "",
+  "note": "",
+  "url": "https://www.newstong.co.kr/view3.aspx?seq=14882223"
+ },
+ {
+  "id": "t05",
+  "cat": "국회",
+  "org": "국회",
+  "time": "10:30",
+  "title": "조국혁신당 신장식 의원 등, 겨울 수급채소 가격 안정 정책토론회",
+  "place": "의원회관 제10간담회의실",
+  "rel": "식품물가",
+  "note": "",
+  "url": "https://www.newspim.com/news/view/20261214001327"
+ },
+ {
+  "id": "t06",
+  "cat": "국회",
+  "org": "국회",
+  "time": "10:40",
+  "title": "임이자 의원, 농업 현안 기자회견",
+  "place": "국회 소통관",
+  "rel": "농식품 정책",
+  "note": "",
+  "url": "https://www.newspim.com/news/view/20261214001327"
+ },
+ {
+  "id": "t07",
+  "cat": "부처",
+  "org": "농식품부",
+  "time": "",
+  "title": "송미령 장관 국외출장(~17일, 미국 뉴욕·페루 리마) — K푸드 뉴욕 수출기획단 간담회, 한-페루 농업협력",
+  "place": "미국·페루",
+  "rel": "가공식품 수출",
+  "note": "",
+  "url": "https://www.ajunews.com/view/20261213093113033"
+ },
+ {
+  "id": "t08",
+  "cat": "부처",
+  "org": "농식품부",
+  "time": "",
+  "title": "식품 기술거래이전 사업 성과공유회",
+  "place": "",
+  "rel": "정부 R&D",
+  "note": "",
+  "url": "https://www.etoday.co.kr/news/view/2660095"
+ },
+ {
+  "id": "t09",
+  "cat": "부처",
+  "org": "기후부",
+  "time": "14:00",
+  "title": "2026년 하반기 기업 기후·에너지·환경 정책협의회",
+  "place": "서울",
+  "rel": "포장재 규제",
+  "note": "",
+  "url": "https://www.newstong.co.kr/view3.aspx?seq=14882223"
+ },
+ {
+  "id": "t10",
+  "cat": "부처",
+  "org": "재경부",
+  "time": "15:00",
+  "title": "수출 플러스 간담회",
+  "place": "",
+  "rel": "가공식품 수출",
+  "note": "",
+  "url": "https://www.newstong.co.kr/view3.aspx?seq=14882223"
+ },
+ {
+  "id": "t11",
+  "cat": "부처",
+  "org": "한국은행",
+  "time": "14:00",
+  "title": "물가안정목표 운영상황 점검 기자설명회",
+  "place": "한은 2층",
+  "rel": "식품물가",
+  "note": "",
+  "url": "https://www.newstong.co.kr/view3.aspx?seq=14882223"
+ }
+]
