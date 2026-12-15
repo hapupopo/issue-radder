@@ -1,0 +1,145 @@
+[
+ {
+  "id": "t01",
+  "cat": "대통령",
+  "org": "대통령",
+  "time": "",
+  "title": "해외순방(~12/19) — 페루 공식방문",
+  "place": "페루 리마",
+  "rel": "",
+  "note": "현지시간 12/16 오후 리마 도착, 동포 만찬 간담회",
+  "url": "https://www.president.go.kr/briefings/a2atOLXS"
+ },
+ {
+  "id": "t02",
+  "cat": "총리",
+  "org": "총리",
+  "time": "10:00",
+  "title": "6·25 전사자 발굴유해 합동봉안식",
+  "place": "국립서울현충원",
+  "rel": "",
+  "note": "",
+  "url": "https://www.news1.kr/politics/assembly/6388061"
+ },
+ {
+  "id": "t03",
+  "cat": "총리",
+  "org": "총리",
+  "time": "14:00",
+  "title": "국가바이오혁신위원회 제2차 전체회의",
+  "place": "정부서울청사",
+  "rel": "정부 R&D",
+  "note": "농식품부 차관·재경부 1차관·과기혁신본부장 등 참석",
+  "url": "https://www.news1.kr/politics/assembly/6388061"
+ },
+ {
+  "id": "t04",
+  "cat": "국회",
+  "org": "국회",
+  "time": "10:00",
+  "title": "조정식 국회의장, 연말연시 군부대 위문 방문",
+  "place": "평택 제2함대사령부",
+  "rel": "",
+  "note": "",
+  "url": "https://www.newstong.co.kr/view3.aspx?seq=14885082"
+ },
+ {
+  "id": "t05",
+  "cat": "국회",
+  "org": "국회",
+  "time": "14:00",
+  "title": "문금주 의원 등, 새로운 수급관리 체계와 쌀산업 발전 과제 토론회",
+  "place": "의원회관 제1세미나실",
+  "rel": "농식품 정책",
+  "note": "",
+  "url": "https://www.newstong.co.kr/view3.aspx?seq=14885082"
+ },
+ {
+  "id": "t06",
+  "cat": "국회",
+  "org": "국회",
+  "time": "14:00",
+  "title": "주철현 의원, 지속가능한 수산업을 위한 외국인근로자 제도개선 정책토론회",
+  "place": "의원회관 제4간담회의실",
+  "rel": "김 수출",
+  "note": "",
+  "url": "https://www.newstong.co.kr/view3.aspx?seq=14885082"
+ },
+ {
+  "id": "t07",
+  "cat": "국회",
+  "org": "국회",
+  "time": "14:00",
+  "title": "김승원 의원 등, 수출 중소기업 관세 환급 지원 체계 토론회",
+  "place": "의원회관 제10간담회의실",
+  "rel": "가공식품 수출",
+  "note": "",
+  "url": "https://www.newstong.co.kr/view3.aspx?seq=14885082"
+ },
+ {
+  "id": "t08",
+  "cat": "국회",
+  "org": "국회",
+  "time": "15:00",
+  "title": "신장식 의원 등, 씨앗의 권리를 농민에게 토론회",
+  "place": "의원회관 제3세미나실",
+  "rel": "농식품 정책",
+  "note": "",
+  "url": "https://www.newstong.co.kr/view3.aspx?seq=14885082"
+ },
+ {
+  "id": "t09",
+  "cat": "부처",
+  "org": "농식품부",
+  "time": "",
+  "title": "송미령 장관 국외출장(~17일, 미국 뉴욕·페루 리마)",
+  "place": "미국·페루",
+  "rel": "가공식품 수출",
+  "note": "",
+  "url": "https://www.newstong.co.kr/view3.aspx?seq=14885085"
+ },
+ {
+  "id": "t10",
+  "cat": "부처",
+  "org": "농식품부",
+  "time": "09:30",
+  "title": "김종구 차관, 월드푸드테크 2026 서밋 개막식(16~17일)",
+  "place": "서울 JW 메리어트 호텔",
+  "rel": "정부 R&D",
+  "note": "",
+  "url": "https://www.newstong.co.kr/view3.aspx?seq=14885085"
+ },
+ {
+  "id": "t11",
+  "cat": "부처",
+  "org": "농식품부",
+  "time": "",
+  "title": "농식품 상생협력 프로그램 성과공유회",
+  "place": "",
+  "rel": "농식품 정책",
+  "note": "",
+  "url": "https://www.etoday.co.kr/news/view/2660095"
+ },
+ {
+  "id": "t12",
+  "cat": "부처",
+  "org": "해수부",
+  "time": "",
+  "title": "2026년 수산식품 수출대전",
+  "place": "",
+  "rel": "김 수출",
+  "note": "",
+  "url": "https://www.etoday.co.kr/news/view/2660095"
+ },
+ {
+  "id": "t13",
+  "cat": "부처",
+  "org": "공정위",
+  "time": "",
+  "title": "CJ올리브영 면담 — 화장품 브랜드 입점 방해 의혹 사실 확인(보도)",
+  "place": "",
+  "rel": "CJ그룹",
+  "note": "",
+  "url": "https://www.news1.kr/industry/distribution/6387684"
+ }
+]
