@@ -1,0 +1,46 @@
+[
+ {
+  "id": "t01",
+  "cat": "대통령",
+  "org": "대통령",
+  "time": "",
+  "title": "해외순방",
+  "place": "",
+  "rel": "",
+  "note": "세부 일정과 귀국 시각은 수집 시점에 미확인",
+  "url": "https://www.news1.kr/politics/president/6392495"
+ },
+ {
+  "id": "t02",
+  "cat": "총리",
+  "org": "총리",
+  "time": "16:30",
+  "title": "제13차 고위당정협의회",
+  "place": "서울공관",
+  "rel": "",
+  "note": "공공기관 지방 이전, 법정 정년 연장, 민생법안 등 논의 전망(언론 보도 기준)",
+  "url": "https://www.news1.kr/politics/president/6392495"
+ },
+ {
+  "id": "t03",
+  "cat": "국회",
+  "org": "국회",
+  "time": "",
+  "title": "본회의·상임위 일정 확인되지 않음(일요일)",
+  "place": "",
+  "rel": "",
+  "note": "",
+  "url": ""
+ },
+ {
+  "id": "t04",
+  "cat": "부처",
+  "org": "기후부",
+  "time": "",
+  "title": "장관, 제27차 한중일 환경장관회의 본회의",
+  "place": "일본 요코하마",
+  "rel": "생분해·PHA",
+  "note": "순환경제·폐기물 등 8개 분야 점검, 제1차 순환경제 기본계획 소개 예정",
+  "url": "https://www.dailian.co.kr/news/view/1728327/%ED%95%9C%EC%A4%91%EC%9D%BC-%ED%99%98%EA%B2%BD%EC%9E%A5%EA%B4%80%ED%9A%8C-19%EC%9D%BC-%EA%B0%9C%EC%B5%9C%EA%B8%B0%ED%9B%84%EC%9C%84%EA%B8%B0-2026"
+ }
+]
