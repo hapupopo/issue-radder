@@ -1,0 +1,101 @@
+[
+ {
+  "id": "t01",
+  "cat": "대통령",
+  "org": "대통령",
+  "time": "",
+  "title": "해외순방 마치고 귀국",
+  "place": "",
+  "rel": "",
+  "note": "귀국 시각은 수집 시점에 미확인",
+  "url": "https://www.newspim.com/news/view/20261220000199"
+ },
+ {
+  "id": "t02",
+  "cat": "총리",
+  "org": "총리",
+  "time": "",
+  "title": "통상업무(공개 일정 없음)",
+  "place": "",
+  "rel": "",
+  "note": "",
+  "url": "https://www.news1.kr/politics/assembly/6392963"
+ },
+ {
+  "id": "t03",
+  "cat": "국회",
+  "org": "법사위",
+  "time": "10:00",
+  "title": "법제사법위원회 전체회의",
+  "place": "본관 406호",
+  "rel": "농식품 정책",
+  "note": "농식품부 장관 14:00 법사위 전체회의 참석(이투데이 부처 주간일정)",
+  "url": "https://www.newspim.com/news/view/20261220000191"
+ },
+ {
+  "id": "t04",
+  "cat": "국회",
+  "org": "행안위",
+  "time": "10:00",
+  "title": "행정안전위원회 전체회의",
+  "place": "본관 445호",
+  "rel": "",
+  "note": "",
+  "url": "https://www.newspim.com/news/view/20261220000191"
+ },
+ {
+  "id": "t05",
+  "cat": "국회",
+  "org": "국방위",
+  "time": "14:00",
+  "title": "국방위원회 전체회의",
+  "place": "본관 419호",
+  "rel": "",
+  "note": "",
+  "url": "https://www.newspim.com/news/view/20261220000191"
+ },
+ {
+  "id": "t06",
+  "cat": "국회",
+  "org": "국회",
+  "time": "10:00",
+  "title": "임이자 의원실 등, 청년 농업인의 현실과 문제 진단",
+  "place": "의원회관 제1소회의실",
+  "rel": "농식품 정책",
+  "note": "",
+  "url": "https://www.newspim.com/news/view/20261220000191"
+ },
+ {
+  "id": "t07",
+  "cat": "부처",
+  "org": "농식품부",
+  "time": "09:30",
+  "title": "장관, 수도권 영농형태양광 시범 조성 준공식",
+  "place": "안성",
+  "rel": "농식품 정책",
+  "note": "",
+  "url": "https://www.etoday.co.kr/news/view/2663025"
+ },
+ {
+  "id": "t08",
+  "cat": "부처",
+  "org": "농식품부",
+  "time": "14:00",
+  "title": "장관, 국회 법사위 전체회의",
+  "place": "국회",
+  "rel": "농식품 정책",
+  "note": "",
+  "url": "https://www.etoday.co.kr/news/view/2663025"
+ },
+ {
+  "id": "t09",
+  "cat": "부처",
+  "org": "공정위",
+  "time": "14:00",
+  "title": "위원장, 제18회 소비자정책위원회",
+  "place": "서울",
+  "rel": "식품물가",
+  "note": "세부 안건 미확인",
+  "url": "https://www.etoday.co.kr/news/view/2663025"
+ }
+]
