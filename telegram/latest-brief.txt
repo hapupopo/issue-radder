@@ -1,76 +1,82 @@
-📡 전략지원 이슈레이더 | 12/21(월)
-🔗 https://hapupopo.github.io/issue-radder/reports/2026-12-21.html
+📡 전략지원 이슈레이더 | 12/22(화)
+🔗 https://hapupopo.github.io/issue-radder/reports/2026-12-22.html
 
 ■ 정부 주요일정
-• 10:00 법사위 법제사법위원회 전체회의 [농식품 정책]
-• 10:00 국회 임이자 의원실 등, 청년 농업인의 현실과 문제 진단 [농식품 정책]
-• 09:30 농식품부 장관, 수도권 영농형태양광 시범 조성 준공식 [농식품 정책]
-• 14:00 농식품부 장관, 국회 법사위 전체회의 [농식품 정책]
-• 14:00 공정위 위원장, 제18회 소비자정책위원회 [식품물가]
+• 10:00 대통령 제54회 국무회의 [정부정책]
+• 16:00 총리 제3차 국무총리 주재 규제합리화위원회 겸 민관합동 전략회의 [정부정책]
+• 10:00 농해수위 농림축산식품해양수산위원회 농림축산식품법안심사소위원회 [농식품 정책]
+• 14:00 국회 이강일 의원실 등, 사모펀드의 외식기업 투자와 소비자물가 [식품물가]
+• 16:00 농식품부 장관, 대한민국식품명인 지정서 수여식 [식품정책]
+• 10:00 농식품부 차관, 국회 농해수위 법안소위 [농식품 정책]
+• 13:30 관계부처 2027년 경제정책방향 관계부처 합동브리핑 [식품물가]
+• 16:00 재경부 2차관, 규제합리화위원회 [정부정책]
 
 ■ 국회 주요일정
-• 12/22(화) 12월 임시국회 본회의(1차) (D-1)
-• 12/29(화) 12월 임시국회 본회의(2차) (D-8)
+• 12/29(화) 12월 임시국회 본회의(2차) (D-7)
 
 ■ 마감·기한
-• 서울그린바이오허브 입주기업 모집(그린바이오·농식품 창업 12개사) ~12/21(월) (D-0)
-• 2027 K-화학산업 대전환 혁신 기술개발사업 기획대상과제 인터넷공시 의견수렴 ~12/21(월) (D-0)
-• 2027 미래 판기술 프로젝트 후보 테마(8개) 인터넷공시 의견수렴 ~12/23(수) (D-2)
-• 2027 한계도전 R&D 연구주제(6개) 의견수렴 ~12/30(수) (D-9)
-• 베트남 복합형 거점 물류센터(DC) 지원사업 참가업체 수시 모집 ~12/31(목) (D-10)
-• 2027 농업과학기술 연구개발사업 신규과제 1차공모(83개 과제, 첫해 약 428억원) ~1/5(화) (D-15)
-• 2027년 수출바우처(산업바우처 525억·긴급대응바우처 424억) 참여기업 모집 ~1/8(금) (D-18)
-• 순천시 그린바이오산업 육성지구 입주기업 공모 ~1/19(화) (D-29)
-• 순환경제 규제특례(샌드박스) 참여기업 모집 — 폐플라스틱 열분해유·폐섬유 재활용 ~1/31(일) (D-41)
+• 2027 미래 판기술 프로젝트 후보 테마(8개) 인터넷공시 의견수렴 ~12/23(수) (D-1)
+• 2027 한계도전 R&D 연구주제(6개) 의견수렴 ~12/30(수) (D-8)
+• 베트남 복합형 거점 물류센터(DC) 지원사업 참가업체 수시 모집 ~12/31(목) (D-9)
+• 2027 농업과학기술 연구개발사업 신규과제 1차공모(83개 과제, 첫해 약 428억원) ~1/5(화) (D-14)
+• 2027년 수출바우처(산업바우처 525억·긴급대응바우처 424억) 참여기업 모집 ~1/8(금) (D-17)
+• 순천시 그린바이오산업 육성지구 입주기업 공모 ~1/19(화) (D-28)
+• 순환경제 규제특례(샌드박스) 참여기업 모집 — 폐플라스틱 열분해유·폐섬유 재활용 ~1/31(일) (D-40)
 
 ■ 주요 관련기사
-• 슈퍼 엘니뇨 공습…밥상 물가 더 오르나 [글로벌 머니플로우] (한국경제TV)
-  https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612210001
-• 따끈한 겨울 간식의 배신…호떡에 어묵까지 줄줄이 올랐다 (아시아경제)
-  https://view.asiae.co.kr/article/2026121815031300880
-• [속보] 이 대통령 “경제·안보 역할 같이 논의”…트럼프 “무역적자 논의” (경향신문)
-  https://www.khan.co.kr/article/202612190639001/
-• 겨울배추는 과잉 마늘은 부족…정부, 농산물 수급 안정 대책 추진 (뉴시스)
-  https://www.newstong.co.kr/view3.aspx?seq=14893108
-• 마라탕 넣고 고사리 뺀 물가지수…전월세 가중치 확대 (아시아경제)
-  https://view.asiae.co.kr/article/2026121813270453915
-• 암참, 공정위원장 초청 간담회…"규제장벽 해소해야" 요청 (연합뉴스)
-  https://supple.kr/news/cmxsehetlvmkmsz9uldy36tbc
-• '미생물 세포공장' 개척한 이상엽 KAIST 교수…세계 합성생물학계가 인정 (아시아경제)
-  https://view.asiae.co.kr/article/2026121809420563477
-• 남양유업, 'K-푸드+ 수출탑' 5000만불 부문 최우수상 (아시아경제)
-  https://view.asiae.co.kr/article/2026121808221120853
-• 산업부·KOTRA, 949억원 규모 '2027년 수출바우처' 모집…지원한도 2억원으로 상향 (데일리안)
-  https://www.dailian.co.kr/news/view/1729317/%EC%82%B0%EC%97%85%EB%B6%80KOTRA-949%EC%96%B5%EC%9B%90-%EA%B7%9C%EB%AA%A8-20-2026
-• 폐플라스틱·폐섬유 재활용에 최대 1억2000만원 지원 (데일리안)
-  https://www.dailian.co.kr/news/view/1729558/%ED%8F%90%ED%94%8C%EB%9D%BC%EC%8A%A4%ED%8B%B1%ED%8F%90%EC%84%AC%EC%9C%A0-%EC%9E%AC%ED%99%9C%EC%9A%A9-%EC%B5%9C%EB%8C%80-1%EC%96%B520-2026
-• 먹거리 안전의 새 복병 '해킹'…식품기업, 보안 투자 20%↑ (이투데이)
-  https://www.etoday.co.kr/news/view/2663080
-• [2026 세계시장 성적표⑫]라면수출 16억불…삼양 中점유율 2.6%, 오리온 해외 매출 70% (미디어펜)
-  https://www.mediapen.com/news/view/1145776
-• 李·트럼프 마러라고 회담 성적표…핵잠·조선 '실익'과 대미 '청구서' 사이 (데일리안)
-  https://www.dailian.co.kr/news/view/1729457/%E6%9D%8E%ED%8A%B8%EB%9F%BC%ED%94%84-%EB%A7%88%EB%9F%AC-%ED%9A%8C%EB%8B%B4-%EC%84%B1%EC%A0%81%ED%91%9C%ED%95%B5%EC%9E%A0%EC%A1%B0%EC%84%A0-%EC%8B%A4-2026
-• 민주, 오늘 고위당정협의회…한은이전·정년연장·민생입법 등 논의 (뉴스1)
-  https://www.news1.kr/politics/assembly/6392331
-• 정국 급랭 속 민주, 22일 본회의 추진…국힘 "탄핵 규탄 필리버스터" (뉴스1)
-  https://www.news1.kr/politics/assembly/6392480
-• [직썰 2026 결산] 내수 부진 넘는 식품업계…‘디저트 유행·해외 확장’ 승부수 (직썰)
-  https://www.ziksir.com/news/articleView.html?idxno=157547
-• 李 "미 협조 덕, 韓 안보·경제 상황 안정"⋯트럼프 "무역적자 해소 논의할 것" (이투데이)
-  https://www.etoday.co.kr/news/view/2662924
-• 매출 늘어도 현금은 빠듯…CJ제일제당, 박린·김대현에 '내실' 특명 (한국금융신문)
-  https://www.fntimes.com/html/view.php?ud=202612182324358638dd55077bc2_18
-• 음식 묻은 플라스틱 그릇이 퇴비로…인천 강소특구서 실증 (OBS경인TV)
-  https://www.obsnews.co.kr/news/articleView.html?idxno=1547621
-• 국산 포도 페루 수출 한 발짝…검역 절차 5단계 진입 합의 (푸드투데이)
-  https://www.foodtoday.or.kr/news/article.html?no=210783
-• “세계인의 일상으로” 이재현의 글로벌 비전…CJ올리브영, 기대만큼 무거워진 어깨 (한국금융신문)
-  https://www.fntimes.com/html/view.php?ud=202612181115146472923defd0cc_18
-• 대전 4개교 인조잔디 교체…대전교육청, 25억 6100만원 확보 (에이티엔뉴스)
-  https://www.atnnews.co.kr/news/articleView.html?idxno=112460
-• 해썹인증원, 20개국과 규제 협력…K-푸드 수출 장벽 해소 나서 (푸드투데이)
-  https://www.foodtoday.or.kr/news/article.html?no=210747
-• CJ제일제당, 햇반 30주년 체험 부스…20일까지 운영 (뉴스핌)
-  https://www.newspim.com/news/view/20261218000145
-• 경기상고 야구장 '비대칭 인조잔디' 개선 예산 1억4천만원 확정 (톱스타뉴스)
-  https://www.topstarnews.net/news/articleView.html?idxno=16303599
+• 농업은 줄어드는데 식품산업은 504조원 성장 (머니투데이)
+  https://www.mt.co.kr/economy/2026/12/22/2026122106055627117
+• CJ제일제당, K푸드 확장… ‘AI 마케팅’ 더했다 (서울신문)
+  https://www.seoul.co.kr/news/economy/industry/2026/12/22/20261222022006
+• "크리스마스엔 닭에게 자유를"… 산타들이 CJ 본사 찾은 까닭 (한국일보)
+  https://www.hankookilbo.com/news/article/A2026122115410002594
+• 美선 찐만두, 日선 교자… 비비고 만두 글로벌 흥행 (파이낸셜뉴스)
+  https://www.fnnews.com/news/202612211823476086
+• [마켓인]CJ제일제당, 연초 회사채 시장 노크…최대 5000억 조달 (이데일리)
+  https://www.edaily.co.kr/News/Read?newsId=03516166645680816&mediaCodeNo=257
+• 위법 농지 3년간 행정처분 유예…농지 특별조치법 법사위 통과 (머니투데이)
+  https://www.mt.co.kr/economy/2026/12/21/2026122116452234734
+• 전북도, 농생명 신규 국책사업 후보과제 6건 발굴…1668억 규모 (뉴시스)
+  https://www.newsis.com/view/NISX20261221_0003918074
+• "어바인에 3호점 출점"…CJ올리브영, 美 공략 속도 (이데일리)
+  https://www.edaily.co.kr/News/Read?newsId=03263606645680816&mediaCodeNo=257
+• 인건비 빠듯한데 "성과급 늘려라" … 30년 만에 국가 R&D 개혁 '진통' (매일경제)
+  https://m.mk.co.kr/amp/12239411
+• CJ푸드빌·농식품부 "미국 뚜레쥬르 K-포도 한정 메뉴 3종 완판" (매일경제)
+  https://stock.mk.co.kr/news/view/1221107
+• 집에서 간편한 한끼도 부담…1년새 다소비 가공식품 26개중 20개 가격↑ (뉴시스)
+  https://www.newsis.com/view/NISX20261221_0003917435
+• 정부, 공주 밤 농가 찾아 CPTPP 관련 의견 청취 (연합뉴스)
+  https://www.yna.co.kr/view/AKR20261221044800003
+• CJ대한통운, 물류센터 시뮬레이터 개발…가상공간서 생산성 검증 (연합뉴스)
+  https://www.yna.co.kr/view/AKR20261221029300030
+• 코스맥스엔비티·바이오, 'K푸드 플러스 수출탑' 최우수상 (연합뉴스)
+  https://www.yna.co.kr/view/AKR20261221024900030
+• 송미령 농식품부 장관 “한국 포도 알리는 데 뚜레쥬르가 큰 역할” (헤럴드경제)
+  https://biz.heraldcorp.com/article/10975540
+• CJ제일제당, 스타트업과 신사업 발굴…"로봇 자동화부터 식품 소재까지" (뉴시스)
+  https://www.newsis.com/view/NISX20261221_0003916950
+• 과징금 1.8조·소송 대상 1.3조…식품업계 법무 리스크 커졌다 (쿠키뉴스)
+  https://www.kukinews.com/article/view/kuk202612210079
+• 생산자물가, 4개월 만에 꺾였다⋯나프타 12%·금융 매매수수료 14% ↓ (이투데이)
+  https://www.etoday.co.kr/news/view/2663586
+• 쿠팡 과징금·식품 담합·프차 줄소송…불황보다 매서웠던 규제 한파[2026년 유통결산]④ (뉴스1)
+  https://www.news1.kr/industry/distribution/6394107
+• 라면ㆍ김 이어… 밥, 'K-푸드 새 주역' 급부상 (대한경제)
+  https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612211421573110210
+• 보광아이엔티, CES 2027서 PHA 소재 휴머노이드 로봇 의류 공개 (에이빙)
+  https://kr.aving.net/news/articleView.html?idxno=1818421
+• 나경원 의원, 신남성초 인조잔디 조성 예산 5억원 확정 (서울일보)
+  http://www.seoulilbo.com/news/articleView.html?idxno=873118
+• 세계 시장서 K푸드 영토 넓히는데…CJ제일제당 덮친 '규제 리스크' (테크M)
+  https://www.techm.kr/news/articleView.html?idxno=158565
+• 해외 매출 6兆 시대 여는 CJ제일제당… 내년 美·유럽 공장 잇달아 가동 (조선비즈)
+  https://biz.chosun.com/distribution/food/2026/12/21/WLFGDVQMMBBUZMLJ4TZZKDNGRU/
+• 내년 ‘농식품 바우처’ 지원금 25% 인상, 수산물까지 확대 (식품저널)
+  http://www.foodnews.co.kr/news/articleView.html?idxno=121511
+• EU 포장재 규제, 국가별 제재금 차이…PFAS 위반 독일 1만유로·이탈리아 15만유로 추진 (임팩트온)
+  https://www.impacton.net/news/articleView.html?idxno=31206
+• 서른살 CJ CGV “2030년까지 글로벌 기술 특별관 2000개로” (조선비즈)
+  https://biz.chosun.com/distribution/channel/2026/12/21/FVX2YOZXXBAA7GTEJFWUTZ2RMY/
+• 한전, 국내 첫 건식 바이오가스 실증 플랜트 준공…폐자원 재생에너지사업 (에너지프로슈머)
+  https://www.energyprosumer.info/7018
