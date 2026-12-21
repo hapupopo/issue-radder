@@ -4,7 +4,9 @@
   (이슈레이더 '주요 인사·부고' 기준과 같음: 관련 부처·상임위 + CJ그룹, 국회의원 부고)
 - .state/people-seen.json 으로 중복 방지(같은 기사, 같은 사람 부고·같은 기관 인사 제목은 한 번만, 30일 보관)
 - 첫 실행은 기존 기사를 '본 것'으로만 기록하고 보내지 않음
-- 환경변수 DRY_RUN=yes 이면 전송 없이 결과만 출력"""
+- 환경변수 DRY_RUN=yes 이면 전송 없이 결과만 출력
+- (12/21) 구글 뉴스가 옛 기사(예: 2010년 CJ 인사)를 '오늘 날짜'로 다시 올리는 경우가 있어,
+  보내기 전 원문 기사를 열어 실제 작성일을 확인하고 오래된 기사는 뺀다(작성일을 못 찾으면 그대로 보냄)"""
 import json, os, sys, html, re, time, urllib.request, urllib.parse
 import xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
@@ -119,6 +121,63 @@ def dedup_key(kind, a, hit):
     lv = re.search(r'장관|차관|본부장|실장급|국장급|과장급|고위|임원|사장|대표', t)
     return '인사:' + hit[0] + ':' + (lv.group(0) if lv else '일반')
 
+DATE_META = [r'article:published_time', r'datePublished', r'og:regDate', r'pubdate', r'publish[-_]?date', r'article:published', r'dable:published_time']
+DATE_TXT = re.compile(r'(?:입력|등록|기사입력|발행|게재|작성)\s*(?:일|일시|시간)?\s*[:：]?\s*(20\d\d|19\d\d)[.\-/년 ]\s*(\d{1,2})[.\-/월 ]\s*(\d{1,2})')
+URL_DATE = re.compile(r'(?<!\d)(20\d\d|19\d\d)[/\-]?(0[1-9]|1[0-2])[/\-]?(0[1-9]|[12]\d|3[01])')
+
+def real_url(gn_link):
+    """구글 뉴스 링크 → 언론사 원문 주소(googlenewsdecoder 가 없거나 실패하면 None)."""
+    try:
+        from googlenewsdecoder import gnewsdecoder
+        r = gnewsdecoder(gn_link, interval=1)
+        return r.get('decoded_url') if r.get('success', r.get('status')) else None
+    except Exception as e:
+        print('  원문 주소 확인 실패:', str(e)[:80]); return None
+
+def to_date(y, m, d):
+    try:
+        return datetime(int(y), int(m), int(d), tzinfo=KST)
+    except ValueError:
+        return None
+
+def article_date(url):
+    """원문 기사의 작성일(날짜만). 주소 속 날짜 → 메타태그 → 본문 '입력 2010.10.31' 순. 못 찾으면 None."""
+    m = URL_DATE.search(urllib.parse.urlparse(url).path)   # 주소 경로의 날짜만(쿼리의 기사번호는 날짜로 오인할 수 있어 제외)
+    if m and (d := to_date(*m.groups())):
+        return d, 'url'
+    try:
+        req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 (issue-radder people alerts)'})
+        with urllib.request.urlopen(req, timeout=15) as r:
+            raw = r.read(600000)
+        page = raw.decode('utf-8', 'ignore')
+        if '\ufffd' in page[:3000] or 'euc-kr' in page[:3000].lower():
+            page = raw.decode('cp949', 'ignore')
+    except Exception as e:
+        print('  원문 열기 실패:', str(e)[:80]); return None, ''
+    for key in DATE_META:
+        m = re.search(r'(?:property|name|itemprop)=["\']' + key + r'["\'][^>]*?content=["\']\s*(\d{4})[-./]?(\d{1,2})[-./]?(\d{1,2})', page, re.I) \
+            or re.search(r'content=["\']\s*(\d{4})[-./]?(\d{1,2})[-./]?(\d{1,2})[^"\']*["\'][^>]*?(?:property|name|itemprop)=["\']' + key + r'["\']', page, re.I) \
+            or re.search(r'["\']' + key + r'["\']\s*:\s*["\']\s*(\d{4})[-./](\d{1,2})[-./](\d{1,2})', page, re.I)
+        if m and (d := to_date(*m.groups())):
+            return d, key
+    m = DATE_TXT.search(re.sub(r'<[^>]+>', ' ', page))
+    if m and (d := to_date(*m.groups())):
+        return d, '본문'
+    return None, ''
+
+def is_stale(a, now):
+    """원문 작성일이 검색 기간(MAX_AGE_H)보다 하루 이상 앞서면 옛 기사로 본다."""
+    url = real_url(a['link'])
+    if not url:
+        return False
+    d, how = article_date(url)
+    if not d:
+        print('  작성일 못 찾음 — 그대로 보냄:', url[:100]); return False
+    old = now - d > timedelta(hours=MAX_AGE_H + 24)
+    if old:
+        print(f"  옛 기사 제외: 원문 작성일 {d:%Y-%m-%d}({how}) · 구글 표시 {a['ts'].astimezone(KST):%m/%d} | {a['title']} | {url[:100]}")
+    return old
+
 def send(text):
     for target in [x.strip() for x in chat.split(',') if x.strip()]:
         req = urllib.request.Request(f'https://api.telegram.org/bot{token}/sendMessage',
@@ -162,6 +221,10 @@ def main():
         if a['id'] in seen:
             continue
         if recent:   # 이미 보낸 소식의 다른 언론사 기사 — 나중에 다시 나오지 않게 기록만
+            if not DRY:
+                seen[a['id']] = now.isoformat()
+            continue
+        if (DRY or not first) and is_stale(a, now):   # 구글이 옛 기사를 새 날짜로 올린 경우 — 기록만 하고 안 보냄
             if not DRY:
                 seen[a['id']] = now.isoformat()
             continue
