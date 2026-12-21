@@ -49,6 +49,7 @@ jobs:
           now=$(TZ=Asia/Seoul date +%H%M); dow=$(TZ=Asia/Seoul date +%u)
           if [ "$DRY_RUN" != "yes" ] && [ "$dow" -ge 6 ]; then echo "주말 — 생략(주말 소식은 월요일 08시 첫 실행에서 보냄)"; exit 0; fi
           if [ "$DRY_RUN" != "yes" ] && { [ "$now" -lt 0800 ] || [ "$now" -gt 1815 ]; }; then echo "운영시간(08~18시) 외 — 생략"; exit 0; fi
+          pip install -q googlenewsdecoder || echo "googlenewsdecoder 설치 실패 — 옛 기사 확인 없이 진행"   # (12/21) 원문 작성일 확인용
           python3 scripts/people_alerts.py
       - name: Save seen-state
         if: always() && !(github.event_name == 'workflow_dispatch' && inputs.dry_run == 'yes')
