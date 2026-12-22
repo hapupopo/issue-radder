@@ -1,0 +1,79 @@
+[
+ {
+  "id": "t01",
+  "cat": "총리",
+  "org": "총리",
+  "time": "10:00",
+  "title": "제2차 공공기관 지방이전 계획 발표",
+  "place": "정부서울청사",
+  "rel": "정부정책",
+  "note": "관계부처 합동브리핑",
+  "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=248836"
+ },
+ {
+  "id": "t02",
+  "cat": "국회",
+  "org": "국회",
+  "time": "",
+  "title": "본회의(제440회 임시회) — 기업구조조정촉진법 연장안 등 일몰법안",
+  "place": "본회의장",
+  "rel": "",
+  "note": "필리버스터 종결 후 표결 예정. 개의 시각 미정",
+  "url": "https://www.newspim.com/news/view/20261222001152"
+ },
+ {
+  "id": "t03",
+  "cat": "국회",
+  "org": "국회",
+  "time": "14:00",
+  "title": "윤준병 의원실 등, 「수산물 이력 깜깜이 라벨 이대로 괜찮은가」 토론회",
+  "place": "의원회관 제10간담회의실",
+  "rel": "김 수출",
+  "note": "수산물 이력·표시 제도",
+  "url": "https://www.newspim.com/news/view/20261222001152"
+ },
+ {
+  "id": "t04",
+  "cat": "부처",
+  "org": "농식품부",
+  "time": "13:00",
+  "title": "장관, 차산업 발전 및 기본소득 지역 현장 간담회",
+  "place": "보성",
+  "rel": "식품정책",
+  "note": "녹차 생산·가공 현장 점검",
+  "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=248836"
+ },
+ {
+  "id": "t05",
+  "cat": "부처",
+  "org": "농식품부",
+  "time": "10:00",
+  "title": "차관, 농업재해보험 심의회",
+  "place": "세종",
+  "rel": "식품정책",
+  "note": "",
+  "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=248836"
+ },
+ {
+  "id": "t06",
+  "cat": "부처",
+  "org": "농식품부",
+  "time": "14:00",
+  "title": "차관, 농업기계화정책 심의회",
+  "place": "세종",
+  "rel": "식품정책",
+  "note": "제10차 농업기계화 기본계획",
+  "url": "https://www.etoday.co.kr/news/view/2663025"
+ },
+ {
+  "id": "t07",
+  "cat": "부처",
+  "org": "국가데이터처",
+  "time": "12:00",
+  "title": "2026 가을배추·무, 콩, 사과, 배 생산량조사 결과 발표",
+  "place": "",
+  "rel": "식품물가",
+  "note": "김치 원료 배추·무 수급",
+  "url": "https://www.etoday.co.kr/news/view/2663025"
+ }
+]
