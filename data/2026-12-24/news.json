@@ -1,0 +1,972 @@
+[
+ {
+  "id": "n776",
+  "date": "2026-12-24",
+  "time": "07:00",
+  "scope": "그룹",
+  "issue": "CJ",
+  "outlet": "딜사이트",
+  "title": "CJ포디플렉스…국민성장펀드 대기 속 고금리 단기채로 연명",
+  "url": "https://dealsite.co.kr/articles/175143"
+ },
+ {
+  "id": "n788",
+  "date": "2026-12-24",
+  "time": "06:00",
+  "scope": "이슈",
+  "issue": "식품물가",
+  "outlet": "뉴스핌",
+  "title": "12월 소비심리 8개월 만에 최저, 증시 조정·반도체 불확실성 여파",
+  "url": "https://www.newspim.com/news/view/20261223001187"
+ },
+ {
+  "id": "n784",
+  "date": "2026-12-24",
+  "time": "06:00",
+  "scope": "이슈",
+  "issue": "김 수출",
+  "outlet": "아이뉴스24",
+  "title": "비싼 김 줄이고 싼 김 늘린다…日 수출 앞둔 K-김의 셈법",
+  "url": "http://www.inews24.com/view/9991243"
+ },
+ {
+  "id": "n786",
+  "date": "2026-12-24",
+  "time": "05:00",
+  "scope": "이슈",
+  "issue": "가공식품 수출",
+  "outlet": "이투데이",
+  "title": "한인마트 넘어 현지 식탁으로⋯aT, K푸드 수출 판로 넓힌다",
+  "url": "https://www.etoday.co.kr/news/view/2664563"
+ },
+ {
+  "id": "n777",
+  "date": "2026-12-24",
+  "time": "04:30",
+  "scope": "이슈",
+  "issue": "농식품 정책",
+  "outlet": "한국일보",
+  "title": "대통령 지시에 1년 당긴 'GMO 완전표시제'… 시행 1주 남았는데 식품업계 '멘붕'",
+  "url": "https://www.hankookilbo.com/news/article/A2026122315530002195"
+ },
+ {
+  "id": "n781",
+  "date": "2026-12-23",
+  "time": "19:46",
+  "scope": "이슈",
+  "issue": "포장재 규제",
+  "outlet": "전자신문",
+  "title": "“여권 없는 포장, EU 수출길 막힌다”…한국형 디지털제품여권 도입 시급",
+  "url": "https://www.etnews.com/20261223000489"
+ },
+ {
+  "id": "n780",
+  "date": "2026-12-23",
+  "time": "17:15",
+  "scope": "이슈",
+  "issue": "바이오가스화",
+  "outlet": "투데이에너지",
+  "title": "바이오가스 생산목표 첫해 105% 달성…지자체별 편차는 과제",
+  "url": "https://www.todayenergy.kr/news/articleView.html?idxno=307395"
+ },
+ {
+  "id": "n787",
+  "date": "2026-12-23",
+  "time": "16:00",
+  "scope": "이슈",
+  "issue": "농식품 정책",
+  "outlet": "뉴시스",
+  "title": "농식품부 장관, 밀 생산단지 방문…파종 지연 점검",
+  "url": "https://www.newsis.com/view/NISX20261223_0003921105"
+ },
+ {
+  "id": "n785",
+  "date": "2026-12-23",
+  "time": "14:17",
+  "scope": "이슈",
+  "issue": "가공식품 수출",
+  "outlet": "아이뉴스24",
+  "title": "불닭, 중국서도 만든다⋯삼양식품, 자싱공장 준공",
+  "url": "http://www.inews24.com/view/9991364"
+ },
+ {
+  "id": "n772",
+  "date": "2026-12-23",
+  "time": "13:41",
+  "scope": "CJ제일제당",
+  "issue": "식품물가",
+  "outlet": "뉴스임팩트",
+  "title": "CJ제일제당 '설탕 담합' 과징금 소송…자진신고 감면 여부 쟁점",
+  "url": "https://www.newsimpact.co.kr/news/articleView.html?idxno=4002540"
+ },
+ {
+  "id": "n779",
+  "date": "2026-12-23",
+  "time": "12:00",
+  "scope": "이슈",
+  "issue": "정부 R&D",
+  "outlet": "서울경제",
+  "title": "AI 신약부터 뇌·컴퓨터 연결까지…정부, 첨단바이오에 8736억 투입",
+  "url": "https://www.sedaily.com/article/20130120"
+ },
+ {
+  "id": "n782",
+  "date": "2026-12-23",
+  "time": "11:00",
+  "scope": "이슈",
+  "issue": "농식품 정책",
+  "outlet": "이투데이",
+  "title": "“수입 늘면 어가 소득 줄어”…해수부, CPTPP 대비 수산업 대책 마련",
+  "url": "https://www.etoday.co.kr/news/view/2664444"
+ },
+ {
+  "id": "n778",
+  "date": "2026-12-23",
+  "time": "10:46",
+  "scope": "이슈",
+  "issue": "정부 R&D",
+  "outlet": "서울경제",
+  "title": "농업도 AI 시대…농기평, 첨단농식품 산업 대전환 기술사업화 본격화",
+  "url": "https://www.sedaily.com/article/20130133"
+ },
+ {
+  "id": "n783",
+  "date": "2026-12-23",
+  "time": "10:35",
+  "scope": "이슈",
+  "issue": "김 수출",
+  "outlet": "미디어펜",
+  "title": "[2026 세계시장 성적표⑮]김 수출 1조4660억…수산물 해외 판로 개척 순항",
+  "url": "https://www.mediapen.com/news/view/1146606"
+ },
+ {
+  "id": "n771",
+  "date": "2026-12-23",
+  "time": "10:35",
+  "scope": "CJ제일제당",
+  "issue": "CJ",
+  "outlet": "파이낸셜뉴스",
+  "title": "CJ제일제당, AI·자체 디자인 시스템으로 자사몰 고도화",
+  "url": "https://www.fnnews.com/news/202612230855430363"
+ },
+ {
+  "id": "n773",
+  "date": "2026-12-23",
+  "time": "09:56",
+  "scope": "그룹",
+  "issue": "CJ",
+  "outlet": "노컷뉴스",
+  "title": "공정위, 다우·CJ의 중앙일보 인수 승인",
+  "url": "https://www.nocutnews.co.kr/news/6625932"
+ },
+ {
+  "id": "n775",
+  "date": "2026-12-23",
+  "time": "09:22",
+  "scope": "그룹",
+  "issue": "CJ",
+  "outlet": "연합뉴스",
+  "title": "'구내식당' 넘어 안방 공략…급식업계, 간편식 메뉴 잇따라 출시",
+  "url": "https://www.yna.co.kr/view/AKR20261223031800030"
+ },
+ {
+  "id": "n774",
+  "date": "2026-12-23",
+  "time": "09:00",
+  "scope": "그룹",
+  "issue": "CJ",
+  "outlet": "뉴스1",
+  "title": "CJ, 사회복지공동모금회에 연말 성금 20억원 기탁",
+  "url": "https://www.news1.kr/industry/distribution/6395966"
+ },
+ {
+  "id": "n764",
+  "date": "2026-12-23",
+  "time": "06:00",
+  "scope": "이슈",
+  "issue": "식품물가",
+  "outlet": "브릿지경제",
+  "title": "연말 가공식품 가격 고공행진⋯ 먹거리 지출 줄인다",
+  "url": "https://www.viva100.com/article/20261222500494"
+ },
+ {
+  "id": "n763",
+  "date": "2026-12-22",
+  "time": "18:20",
+  "scope": "이슈",
+  "issue": "식품물가",
+  "outlet": "파이낸셜뉴스",
+  "title": "\"내년 성장률 3.9%\"… 3대 민생에 50조 푼다 [2027 경제정책방향]",
+  "url": "https://www.fnnews.com/news/202612221820577113"
+ },
+ {
+  "id": "n769",
+  "date": "2026-12-22",
+  "time": "18:09",
+  "scope": "그룹",
+  "issue": "CJ",
+  "outlet": "아시아경제",
+  "title": "\"CJ, 올리브영과 합병 가능성…목표가 18만원 유지\"[클릭 e종목]",
+  "url": "https://view.asiae.co.kr/article/2026122216162705164"
+ },
+ {
+  "id": "n767",
+  "date": "2026-12-22",
+  "time": "17:30",
+  "scope": "이슈",
+  "issue": "농식품 정책",
+  "outlet": "파이낸셜뉴스",
+  "title": "2026년 대한민국식품명인 4명 신규 지정… '유과·볶음청국장·진주비빔밥·쌀엿' 분야 선정",
+  "url": "https://www.fnnews.com/news/202612221022424983"
+ },
+ {
+  "id": "n762",
+  "date": "2026-12-22",
+  "time": "16:15",
+  "scope": "이슈",
+  "issue": "식품물가",
+  "outlet": "핀포인트뉴스",
+  "title": "공정위, 내년에도 먹거리 담합 정조준…불공정행위 엄단",
+  "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516795"
+ },
+ {
+  "id": "n760",
+  "date": "2026-12-22",
+  "time": "15:00",
+  "scope": "이슈",
+  "issue": "식품물가",
+  "outlet": "아이뉴스24",
+  "title": "[2027 경제정책방향] 먹거리 물가 안정 총력…식품 관세 낮추고 배달쿠폰 지원",
+  "url": "https://m.inews24.com/v/9990812"
+ },
+ {
+  "id": "n768",
+  "date": "2026-12-22",
+  "time": "14:56",
+  "scope": "CJ제일제당",
+  "issue": "CJ",
+  "outlet": "디지털데일리",
+  "title": "[2026 혁신상품] 210g에서 110g으로…CJ제일제당, 밥 한 공기의 기준을 바꾸다",
+  "url": "https://www.ddaily.co.kr/page/view/2026122212013915662"
+ },
+ {
+  "id": "n770",
+  "date": "2026-12-22",
+  "time": "14:30",
+  "scope": "그룹",
+  "issue": "CJ",
+  "outlet": "쿠키뉴스",
+  "title": "CJ대한통운 \"2029년까지 매출·영업익 10~15%씩 성장 목표\"",
+  "url": "https://www.kukinews.com/article/view/kuk202612220123"
+ },
+ {
+  "id": "n765",
+  "date": "2026-12-22",
+  "time": "11:44",
+  "scope": "이슈",
+  "issue": "정부 R&D",
+  "outlet": "헤럴드경제",
+  "title": "SMR·양자컴퓨터…7대 미래산업에 4조 쓴다 [2027 경제정책방향]",
+  "url": "https://biz.heraldcorp.com/article/10977170"
+ },
+ {
+  "id": "n761",
+  "date": "2026-12-22",
+  "time": "11:24",
+  "scope": "이슈",
+  "issue": "식품물가",
+  "outlet": "헤럴드경제",
+  "title": "'성장→민생' 구심점 전환…일자리 11.5조 투입 239만명+α 고용 뒷받침[2027 경제정책방향]",
+  "url": "https://biz.heraldcorp.com/article/10977093"
+ },
+ {
+  "id": "n766",
+  "date": "2026-12-22",
+  "time": "10:07",
+  "scope": "이슈",
+  "issue": "김 수출",
+  "outlet": "뉴데일리",
+  "title": "수출 11억달러 시대 연 K-김 … 동원F&B '양반김' 글로벌 인지도 높인다",
+  "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/22/2026122250037.html"
+ },
+ {
+  "id": "n743",
+  "date": "2026-12-22",
+  "time": "06:00",
+  "scope": "이슈",
+  "issue": "식품물가",
+  "outlet": "쿠키뉴스",
+  "title": "과징금 1.8조·소송 대상 1.3조…식품업계 법무 리스크 커졌다",
+  "url": "https://www.kukinews.com/article/view/kuk202612210079"
+ },
+ {
+  "id": "n746",
+  "date": "2026-12-22",
+  "time": "06:00",
+  "scope": "이슈",
+  "issue": "식품물가",
+  "outlet": "이투데이",
+  "title": "생산자물가, 4개월 만에 꺾였다⋯나프타 12%·금융 매매수수료 14% ↓",
+  "url": "https://www.etoday.co.kr/news/view/2663586"
+ },
+ {
+  "id": "n744",
+  "date": "2026-12-22",
+  "time": "05:30",
+  "scope": "이슈",
+  "issue": "식품물가",
+  "outlet": "뉴스1",
+  "title": "쿠팡 과징금·식품 담합·프차 줄소송…불황보다 매서웠던 규제 한파[2026년 유통결산]④",
+  "url": "https://www.news1.kr/industry/distribution/6394107"
+ },
+ {
+  "id": "n747",
+  "date": "2026-12-22",
+  "time": "05:20",
+  "scope": "이슈",
+  "issue": "가공식품 수출",
+  "outlet": "대한경제",
+  "title": "라면ㆍ김 이어… 밥, 'K-푸드 새 주역' 급부상",
+  "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612211421573110210"
+ },
+ {
+  "id": "n750",
+  "date": "2026-12-22",
+  "time": "05:00",
+  "scope": "이슈",
+  "issue": "농식품 정책",
+  "outlet": "머니투데이",
+  "title": "농업은 줄어드는데 식품산업은 504조원 성장",
+  "url": "https://www.mt.co.kr/economy/2026/12/22/2026122106055627117"
+ },
+ {
+  "id": "n735",
+  "date": "2026-12-22",
+  "time": "00:11",
+  "scope": "CJ제일제당",
+  "issue": "CJ",
+  "outlet": "서울신문",
+  "title": "CJ제일제당, K푸드 확장… ‘AI 마케팅’ 더했다",
+  "url": "https://www.seoul.co.kr/news/economy/industry/2026/12/22/20261222022006"
+ },
+ {
+  "id": "n756",
+  "date": "2026-12-21",
+  "time": "19:27",
+  "scope": "이슈",
+  "issue": "PHA·생분해",
+  "outlet": "에이빙",
+  "title": "보광아이엔티, CES 2027서 PHA 소재 휴머노이드 로봇 의류 공개",
+  "url": "https://kr.aving.net/news/articleView.html?idxno=1818421"
+ },
+ {
+  "id": "n736",
+  "date": "2026-12-21",
+  "time": "19:00",
+  "scope": "CJ제일제당",
+  "issue": "CJ",
+  "outlet": "한국일보",
+  "title": "\"크리스마스엔 닭에게 자유를\"… 산타들이 CJ 본사 찾은 까닭",
+  "url": "https://www.hankookilbo.com/news/article/A2026122115410002594"
+ },
+ {
+  "id": "n733",
+  "date": "2026-12-21",
+  "time": "18:23",
+  "scope": "CJ제일제당",
+  "issue": "CJ",
+  "outlet": "파이낸셜뉴스",
+  "title": "美선 찐만두, 日선 교자… 비비고 만두 글로벌 흥행",
+  "url": "https://www.fnnews.com/news/202612211823476086"
+ },
+ {
+  "id": "n732",
+  "date": "2026-12-21",
+  "time": "17:52",
+  "scope": "CJ제일제당",
+  "issue": "CJ",
+  "outlet": "이데일리",
+  "title": "[마켓인]CJ제일제당, 연초 회사채 시장 노크…최대 5000억 조달",
+  "url": "https://www.edaily.co.kr/News/Read?newsId=03516166645680816&mediaCodeNo=257"
+ },
+ {
+  "id": "n755",
+  "date": "2026-12-21",
+  "time": "17:37",
+  "scope": "이슈",
+  "issue": "인조잔디·미세플라스틱",
+  "outlet": "서울일보",
+  "title": "나경원 의원, 신남성초 인조잔디 조성 예산 5억원 확정",
+  "url": "http://www.seoulilbo.com/news/articleView.html?idxno=873118"
+ },
+ {
+  "id": "n751",
+  "date": "2026-12-21",
+  "time": "17:15",
+  "scope": "이슈",
+  "issue": "농식품 정책",
+  "outlet": "머니투데이",
+  "title": "위법 농지 3년간 행정처분 유예…농지 특별조치법 법사위 통과",
+  "url": "https://www.mt.co.kr/economy/2026/12/21/2026122116452234734"
+ },
+ {
+  "id": "n754",
+  "date": "2026-12-21",
+  "time": "17:01",
+  "scope": "이슈",
+  "issue": "정부 R&D",
+  "outlet": "뉴시스",
+  "title": "전북도, 농생명 신규 국책사업 후보과제 6건 발굴…1668억 규모",
+  "url": "https://www.newsis.com/view/NISX20261221_0003918074"
+ },
+ {
+  "id": "n734",
+  "date": "2026-12-21",
+  "time": "16:46",
+  "scope": "CJ제일제당",
+  "issue": "CJ",
+  "outlet": "테크M",
+  "title": "세계 시장서 K푸드 영토 넓히는데…CJ제일제당 덮친 '규제 리스크'",
+  "url": "https://www.techm.kr/news/articleView.html?idxno=158565"
+ },
+ {
+  "id": "n739",
+  "date": "2026-12-21",
+  "time": "16:41",
+  "scope": "그룹",
+  "issue": "CJ",
+  "outlet": "이데일리",
+  "title": "\"어바인에 3호점 출점\"…CJ올리브영, 美 공략 속도",
+  "url": "https://www.edaily.co.kr/News/Read?newsId=03263606645680816&mediaCodeNo=257"
+ },
+ {
+  "id": "n753",
+  "date": "2026-12-21",
+  "time": "16:31",
+  "scope": "이슈",
+  "issue": "정부 R&D",
+  "outlet": "매일경제",
+  "title": "인건비 빠듯한데 \"성과급 늘려라\" … 30년 만에 국가 R&D 개혁 '진통'",
+  "url": "https://m.mk.co.kr/amp/12239411"
+ },
+ {
+  "id": "n731",
+  "date": "2026-12-21",
+  "time": "15:04",
+  "scope": "CJ제일제당",
+  "issue": "CJ",
+  "outlet": "조선비즈",
+  "title": "해외 매출 6兆 시대 여는 CJ제일제당… 내년 美·유럽 공장 잇달아 가동",
+  "url": "https://biz.chosun.com/distribution/food/2026/12/21/WLFGDVQMMBBUZMLJ4TZZKDNGRU/"
+ },
+ {
+  "id": "n741",
+  "date": "2026-12-21",
+  "time": "14:01",
+  "scope": "그룹",
+  "issue": "CJ",
+  "outlet": "매일경제",
+  "title": "CJ푸드빌·농식품부 \"미국 뚜레쥬르 K-포도 한정 메뉴 3종 완판\"",
+  "url": "https://stock.mk.co.kr/news/view/1221107"
+ },
+ {
+  "id": "n745",
+  "date": "2026-12-21",
+  "time": "14:00",
+  "scope": "이슈",
+  "issue": "식품물가",
+  "outlet": "뉴시스",
+  "title": "집에서 간편한 한끼도 부담…1년새 다소비 가공식품 26개중 20개 가격↑",
+  "url": "https://www.newsis.com/view/NISX20261221_0003917435"
+ },
+ {
+  "id": "n749",
+  "date": "2026-12-21",
+  "time": "11:08",
+  "scope": "이슈",
+  "issue": "농식품 정책",
+  "outlet": "식품저널",
+  "title": "내년 ‘농식품 바우처’ 지원금 25% 인상, 수산물까지 확대",
+  "url": "http://www.foodnews.co.kr/news/articleView.html?idxno=121511"
+ },
+ {
+  "id": "n752",
+  "date": "2026-12-21",
+  "time": "11:00",
+  "scope": "이슈",
+  "issue": "농식품 정책",
+  "outlet": "연합뉴스",
+  "title": "정부, 공주 밤 농가 찾아 CPTPP 관련 의견 청취",
+  "url": "https://www.yna.co.kr/view/AKR20261221044800003"
+ },
+ {
+  "id": "n759",
+  "date": "2026-12-21",
+  "time": "10:49",
+  "scope": "이슈",
+  "issue": "포장재 규제",
+  "outlet": "임팩트온",
+  "title": "EU 포장재 규제, 국가별 제재금 차이…PFAS 위반 독일 1만유로·이탈리아 15만유로 추진",
+  "url": "https://www.impacton.net/news/articleView.html?idxno=31206"
+ },
+ {
+  "id": "n738",
+  "date": "2026-12-21",
+  "time": "09:58",
+  "scope": "그룹",
+  "issue": "CJ",
+  "outlet": "연합뉴스",
+  "title": "CJ대한통운, 물류센터 시뮬레이터 개발…가상공간서 생산성 검증",
+  "url": "https://www.yna.co.kr/view/AKR20261221029300030"
+ },
+ {
+  "id": "n748",
+  "date": "2026-12-21",
+  "time": "09:38",
+  "scope": "이슈",
+  "issue": "가공식품 수출",
+  "outlet": "연합뉴스",
+  "title": "코스맥스엔비티·바이오, 'K푸드 플러스 수출탑' 최우수상",
+  "url": "https://www.yna.co.kr/view/AKR20261221024900030"
+ },
+ {
+  "id": "n742",
+  "date": "2026-12-21",
+  "time": "09:30",
+  "scope": "그룹",
+  "issue": "CJ",
+  "outlet": "헤럴드경제",
+  "title": "송미령 농식품부 장관 “한국 포도 알리는 데 뚜레쥬르가 큰 역할”",
+  "url": "https://biz.heraldcorp.com/article/10975540"
+ },
+ {
+  "id": "n730",
+  "date": "2026-12-21",
+  "time": "09:20",
+  "scope": "CJ제일제당",
+  "issue": "CJ",
+  "outlet": "뉴시스",
+  "title": "CJ제일제당, 스타트업과 신사업 발굴…\"로봇 자동화부터 식품 소재까지\"",
+  "url": "https://www.newsis.com/view/NISX20261221_0003916950"
+ },
+ {
+  "id": "n740",
+  "date": "2026-12-21",
+  "time": "09:01",
+  "scope": "그룹",
+  "issue": "CJ",
+  "outlet": "조선비즈",
+  "title": "서른살 CJ CGV “2030년까지 글로벌 기술 특별관 2000개로”",
+  "url": "https://biz.chosun.com/distribution/channel/2026/12/21/FVX2YOZXXBAA7GTEJFWUTZ2RMY/"
+ },
+ {
+  "id": "n757",
+  "date": "2026-12-21",
+  "time": "07:24",
+  "scope": "이슈",
+  "issue": "바이오가스화",
+  "outlet": "에너지프로슈머",
+  "title": "한전, 국내 첫 건식 바이오가스 실증 플랜트 준공…폐자원 재생에너지사업",
+  "url": "https://www.energyprosumer.info/7018"
+ },
+ {
+  "id": "n724",
+  "date": "2026-12-21",
+  "time": "06:52",
+  "scope": "이슈",
+  "issue": "식품물가",
+  "outlet": "한국경제TV",
+  "title": "슈퍼 엘니뇨 공습…밥상 물가 더 오르나 [글로벌 머니플로우]",
+  "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612210001"
+ },
+ {
+  "id": "n725",
+  "date": "2026-12-21",
+  "time": "06:00",
+  "scope": "이슈",
+  "issue": "가공식품 수출",
+  "outlet": "데일리안",
+  "title": "산업부·KOTRA, 949억원 규모 '2027년 수출바우처' 모집…지원한도 2억원으로 상향",
+  "url": "https://www.dailian.co.kr/news/view/1729317/%EC%82%B0%EC%97%85%EB%B6%80KOTRA-949%EC%96%B5%EC%9B%90-%EA%B7%9C%EB%AA%A8-20-2026"
+ },
+ {
+  "id": "n726",
+  "date": "2026-12-21",
+  "time": "06:00",
+  "scope": "이슈",
+  "issue": "PHA·생분해",
+  "outlet": "데일리안",
+  "title": "폐플라스틱·폐섬유 재활용에 최대 1억2000만원 지원",
+  "url": "https://www.dailian.co.kr/news/view/1729558/%ED%8F%90%ED%94%8C%EB%9D%BC%EC%8A%A4%ED%8B%B1%ED%8F%90%EC%84%AC%EC%9C%A0-%EC%9E%AC%ED%99%9C%EC%9A%A9-%EC%B5%9C%EB%8C%80-1%EC%96%B520-2026"
+ },
+ {
+  "id": "n758",
+  "date": "2026-12-20",
+  "time": "19:14",
+  "scope": "이슈",
+  "issue": "김 수출",
+  "outlet": "경인일보",
+  "title": "고수온에 작황 부진… 김 빠지는 경기바다",
+  "url": "https://www.kyeongin.com/article/1777143"
+ },
+ {
+  "id": "n727",
+  "date": "2026-12-20",
+  "time": "14:02",
+  "scope": "CJ제일제당",
+  "issue": "CJ",
+  "outlet": "이투데이",
+  "title": "먹거리 안전의 새 복병 '해킹'…식품기업, 보안 투자 20%↑",
+  "url": "https://www.etoday.co.kr/news/view/2663080"
+ },
+ {
+  "id": "n728",
+  "date": "2026-12-20",
+  "time": "09:00",
+  "scope": "이슈",
+  "issue": "가공식품 수출",
+  "outlet": "미디어펜",
+  "title": "[2026 세계시장 성적표⑫]라면수출 16억불…삼양 中점유율 2.6%, 오리온 해외 매출 70%",
+  "url": "https://www.mediapen.com/news/view/1145776"
+ },
+ {
+  "id": "n737",
+  "date": "2026-12-20",
+  "time": "09:00",
+  "scope": "CJ제일제당",
+  "issue": "CJ",
+  "outlet": "에너지경제신문",
+  "title": "[현장] CJ제일제당 빠진 햇반 용기 수거 캠페인…재활용 ‘난항’",
+  "url": "https://m.ekn.kr/view.php?key=20261219029535336"
+ },
+ {
+  "id": "n716",
+  "date": "2026-12-20",
+  "time": "07:00",
+  "scope": "이슈",
+  "issue": "가공식품 수출",
+  "outlet": "데일리안",
+  "title": "李·트럼프 마러라고 회담 성적표…핵잠·조선 '실익'과 대미 '청구서' 사이",
+  "url": "https://www.dailian.co.kr/news/view/1729457/%E6%9D%8E%ED%8A%B8%EB%9F%BC%ED%94%84-%EB%A7%88%EB%9F%AC-%ED%9A%8C%EB%8B%B4-%EC%84%B1%EC%A0%81%ED%91%9C%ED%95%B5%EC%9E%A0%EC%A1%B0%EC%84%A0-%EC%8B%A4-2026"
+ },
+ {
+  "id": "n717",
+  "date": "2026-12-20",
+  "time": "06:01",
+  "scope": "이슈",
+  "issue": "농식품 정책",
+  "outlet": "뉴스1",
+  "title": "민주, 오늘 고위당정협의회…한은이전·정년연장·민생입법 등 논의",
+  "url": "https://www.news1.kr/politics/assembly/6392331"
+ },
+ {
+  "id": "n718",
+  "date": "2026-12-20",
+  "time": "06:00",
+  "scope": "이슈",
+  "issue": "농식품 정책",
+  "outlet": "뉴스1",
+  "title": "정국 급랭 속 민주, 22일 본회의 추진…국힘 \"탄핵 규탄 필리버스터\"",
+  "url": "https://www.news1.kr/politics/assembly/6392480"
+ },
+ {
+  "id": "n719",
+  "date": "2026-12-20",
+  "time": "06:00",
+  "scope": "이슈",
+  "issue": "식품물가",
+  "outlet": "직썰",
+  "title": "[직썰 2026 결산] 내수 부진 넘는 식품업계…‘디저트 유행·해외 확장’ 승부수",
+  "url": "https://www.ziksir.com/news/articleView.html?idxno=157547"
+ },
+ {
+  "id": "n720",
+  "date": "2026-12-19",
+  "time": "08:34",
+  "scope": "이슈",
+  "issue": "식품물가",
+  "outlet": "아시아경제",
+  "title": "따끈한 겨울 간식의 배신…호떡에 어묵까지 줄줄이 올랐다",
+  "url": "https://view.asiae.co.kr/article/2026121815031300880"
+ },
+ {
+  "id": "n702",
+  "date": "2026-12-19",
+  "time": "06:45",
+  "scope": "이슈",
+  "issue": "가공식품 수출",
+  "outlet": "이투데이",
+  "title": "李 \"미 협조 덕, 韓 안보·경제 상황 안정\"⋯트럼프 \"무역적자 해소 논의할 것\"",
+  "url": "https://www.etoday.co.kr/news/view/2662924"
+ },
+ {
+  "id": "n703",
+  "date": "2026-12-19",
+  "time": "06:39",
+  "scope": "이슈",
+  "issue": "가공식품 수출",
+  "outlet": "경향신문",
+  "title": "[속보] 이 대통령 “경제·안보 역할 같이 논의”…트럼프 “무역적자 논의”",
+  "url": "https://www.khan.co.kr/article/202612190639001/"
+ },
+ {
+  "id": "n729",
+  "date": "2026-12-18",
+  "time": "23:24",
+  "scope": "CJ제일제당",
+  "issue": "CJ",
+  "outlet": "한국금융신문",
+  "title": "매출 늘어도 현금은 빠듯…CJ제일제당, 박린·김대현에 '내실' 특명",
+  "url": "https://www.fntimes.com/html/view.php?ud=202612182324358638dd55077bc2_18"
+ },
+ {
+  "id": "n704",
+  "date": "2026-12-18",
+  "time": "19:24",
+  "scope": "이슈",
+  "issue": "식품물가",
+  "outlet": "뉴시스",
+  "title": "겨울배추는 과잉 마늘은 부족…정부, 농산물 수급 안정 대책 추진",
+  "url": "https://www.newstong.co.kr/view3.aspx?seq=14893108"
+ },
+ {
+  "id": "n721",
+  "date": "2026-12-18",
+  "time": "18:03",
+  "scope": "이슈",
+  "issue": "PHA·생분해",
+  "outlet": "OBS경인TV",
+  "title": "음식 묻은 플라스틱 그릇이 퇴비로…인천 강소특구서 실증",
+  "url": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547621"
+ },
+ {
+  "id": "n705",
+  "date": "2026-12-18",
+  "time": "17:08",
+  "scope": "이슈",
+  "issue": "가공식품 수출",
+  "outlet": "푸드투데이",
+  "title": "국산 포도 페루 수출 한 발짝…검역 절차 5단계 진입 합의",
+  "url": "https://www.foodtoday.or.kr/news/article.html?no=210783"
+ },
+ {
+  "id": "n722",
+  "date": "2026-12-18",
+  "time": "13:35",
+  "scope": "CJ",
+  "issue": "CJ",
+  "outlet": "한국금융신문",
+  "title": "“세계인의 일상으로” 이재현의 글로벌 비전…CJ올리브영, 기대만큼 무거워진 어깨",
+  "url": "https://www.fntimes.com/html/view.php?ud=202612181115146472923defd0cc_18"
+ },
+ {
+  "id": "n706",
+  "date": "2026-12-18",
+  "time": "13:27",
+  "scope": "이슈",
+  "issue": "식품물가",
+  "outlet": "아시아경제",
+  "title": "마라탕 넣고 고사리 뺀 물가지수…전월세 가중치 확대",
+  "url": "https://view.asiae.co.kr/article/2026121813270453915"
+ },
+ {
+  "id": "n707",
+  "date": "2026-12-18",
+  "time": "12:00",
+  "scope": "이슈",
+  "issue": "식품물가",
+  "outlet": "연합뉴스",
+  "title": "암참, 공정위원장 초청 간담회…\"규제장벽 해소해야\" 요청",
+  "url": "https://supple.kr/news/cmxsehetlvmkmsz9uldy36tbc"
+ },
+ {
+  "id": "n723",
+  "date": "2026-12-18",
+  "time": "10:00",
+  "scope": "이슈",
+  "issue": "인조잔디·미세플라스틱",
+  "outlet": "에이티엔뉴스",
+  "title": "대전 4개교 인조잔디 교체…대전교육청, 25억 6100만원 확보",
+  "url": "https://www.atnnews.co.kr/news/articleView.html?idxno=112460"
+ },
+ {
+  "id": "n708",
+  "date": "2026-12-18",
+  "time": "09:54",
+  "scope": "이슈",
+  "issue": "가공식품 수출",
+  "outlet": "푸드투데이",
+  "title": "해썹인증원, 20개국과 규제 협력…K-푸드 수출 장벽 해소 나서",
+  "url": "https://www.foodtoday.or.kr/news/article.html?no=210747"
+ },
+ {
+  "id": "n709",
+  "date": "2026-12-18",
+  "time": "09:42",
+  "scope": "이슈",
+  "issue": "정부 R&D",
+  "outlet": "아시아경제",
+  "title": "'미생물 세포공장' 개척한 이상엽 KAIST 교수…세계 합성생물학계가 인정",
+  "url": "https://view.asiae.co.kr/article/2026121809420563477"
+ },
+ {
+  "id": "n710",
+  "date": "2026-12-18",
+  "time": "08:39",
+  "scope": "이슈",
+  "issue": "가공식품 수출",
+  "outlet": "아시아경제",
+  "title": "남양유업, 'K-푸드+ 수출탑' 5000만불 부문 최우수상",
+  "url": "https://view.asiae.co.kr/article/2026121808221120853"
+ },
+ {
+  "id": "n711",
+  "date": "2026-12-18",
+  "time": "08:34",
+  "scope": "CJ제일제당",
+  "issue": "CJ",
+  "outlet": "뉴스핌",
+  "title": "CJ제일제당, 햇반 30주년 체험 부스…20일까지 운영",
+  "url": "https://www.newspim.com/news/view/20261218000145"
+ },
+ {
+  "id": "n712",
+  "date": "2026-12-18",
+  "time": "07:50",
+  "scope": "이슈",
+  "issue": "인조잔디·미세플라스틱",
+  "outlet": "톱스타뉴스",
+  "title": "경기상고 야구장 '비대칭 인조잔디' 개선 예산 1억4천만원 확정",
+  "url": "https://www.topstarnews.net/news/articleView.html?idxno=16303599"
+ },
+ {
+  "id": "n691",
+  "date": "2026-12-18",
+  "time": "07:00",
+  "scope": "이슈",
+  "issue": "김 수출",
+  "outlet": "뉴스1",
+  "title": "수출 1조 달러 힘 보탠 K-씨푸드…해수부 지원·시장 다변화 결실",
+  "url": "https://www.news1.kr/economy/idustry-trade/6390746"
+ },
+ {
+  "id": "n692",
+  "date": "2026-12-18",
+  "time": "06:00",
+  "scope": "이슈",
+  "issue": "식품물가",
+  "outlet": "데일리한국",
+  "title": "[2026 결산] 담합·고물가에 몸살 앓은 식품업계…해외서 활로 찾다",
+  "url": "https://daily.hankooki.com/news/articleView.html?idxno=1436061"
+ },
+ {
+  "id": "n713",
+  "date": "2026-12-18",
+  "time": "01:22",
+  "scope": "CJ",
+  "issue": "CJ",
+  "outlet": "서울신문",
+  "title": "CJ, AI 전환·인수합병 확대… 이재현 “글로벌 라이프스타일 리더 될 것”",
+  "url": "https://www.seoul.co.kr/news/economy/industry/2026/12/18/20261218031003"
+ },
+ {
+  "id": "n693",
+  "date": "2026-12-17",
+  "time": "21:30",
+  "scope": "이슈",
+  "issue": "가공식품 수출",
+  "outlet": "세계일보",
+  "title": "‘불닭’ 열풍 타고 12억9000만弗… 삼양식품, 수출탑 4년 연속 대상",
+  "url": "https://www.segye.com/newsView/20261217516350"
+ },
+ {
+  "id": "n694",
+  "date": "2026-12-17",
+  "time": "17:18",
+  "scope": "이슈",
+  "issue": "가공식품 수출",
+  "outlet": "미디어펜",
+  "title": "K-푸드+ 수출 135억 달러 돌파… 성과 이끈 기업·농가 50곳 포상",
+  "url": "https://www.mediapen.com/news/view/1145388"
+ },
+ {
+  "id": "n695",
+  "date": "2026-12-17",
+  "time": "14:49",
+  "scope": "그룹",
+  "issue": "CJ",
+  "outlet": "이데일리",
+  "title": "올리브영 ‘무신사 입점 방해’ 의혹…공정위, 별도 조사 단서 못 찾아",
+  "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=03352166645679504"
+ },
+ {
+  "id": "n696",
+  "date": "2026-12-17",
+  "time": "14:14",
+  "scope": "그룹",
+  "issue": "CJ",
+  "outlet": "주간한국",
+  "title": "CJ, 글로벌 라이프스타일 기업 도약 선언…AI·M&A 투자 확대",
+  "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7199376"
+ },
+ {
+  "id": "n697",
+  "date": "2026-12-17",
+  "time": "10:56",
+  "scope": "이슈",
+  "issue": "가공식품 수출",
+  "outlet": "뉴스핌",
+  "title": "K푸드 수출 100억달러 시대의 착시…라면 빼면 성장률 '1.7%'",
+  "url": "https://www.newspim.com/news/view/20261217000468"
+ },
+ {
+  "id": "n698",
+  "date": "2026-12-17",
+  "time": "10:42",
+  "scope": "그룹",
+  "issue": "CJ",
+  "outlet": "머니투데이방송",
+  "title": "IPO 앞둔 무신사, 올리브영 저격 속내는? [이슈파이팅]",
+  "url": "https://news.mtn.co.kr/article/2026121710422031350"
+ },
+ {
+  "id": "n699",
+  "date": "2026-12-17",
+  "time": "10:16",
+  "scope": "이슈",
+  "issue": "식품물가",
+  "outlet": "아시아경제",
+  "title": "수출·투자 호황 속 민간소비 주춤…정부 “소비 회복, 내년 초 시차 두고 온다”",
+  "url": "https://view.asiae.co.kr/article/2026121710164371796"
+ },
+ {
+  "id": "n700",
+  "date": "2026-12-17",
+  "time": "10:00",
+  "scope": "이슈",
+  "issue": "식품물가",
+  "outlet": "서울경제",
+  "title": "정부, 소비 ‘개선’서 ‘주춤’으로...성장세는 견조",
+  "url": "https://m.sedaily.com/article/20127750"
+ },
+ {
+  "id": "n714",
+  "date": "2026-12-17",
+  "time": "09:54",
+  "scope": "이슈",
+  "issue": "농식품 정책",
+  "outlet": "서울경제",
+  "title": "與, 22·29일 본회의 열어 일몰법안 처리…“미처리 땐 국민 세 부담 7000억”",
+  "url": "https://www.sedaily.com/article/20127762"
+ },
+ {
+  "id": "n701",
+  "date": "2026-12-17",
+  "time": "09:53",
+  "scope": "그룹",
+  "issue": "CJ",
+  "outlet": "이데일리",
+  "title": "이재현 “운명 결정할 3년”…CJ, 글로벌 영토 확장에 사활",
+  "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02246806645679504"
+ }
+]
