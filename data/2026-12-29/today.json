@@ -1,0 +1,68 @@
+[
+ {
+  "id": "t01",
+  "cat": "대통령",
+  "org": "대통령",
+  "time": "10:00",
+  "title": "국무회의",
+  "place": "청와대 본관",
+  "rel": "",
+  "note": "",
+  "url": "https://www.newspim.com/news/view/20261229000013"
+ },
+ {
+  "id": "t02",
+  "cat": "총리",
+  "org": "총리",
+  "time": "08:55",
+  "title": "12·29 여객기참사 2주기 기억식",
+  "place": "전남 무안",
+  "rel": "",
+  "note": "",
+  "url": "https://www.news1.kr/politics/assembly/6400891"
+ },
+ {
+  "id": "t03",
+  "cat": "총리",
+  "org": "총리",
+  "time": "15:00",
+  "title": "세종특별자치시지원위원회",
+  "place": "정부세종청사",
+  "rel": "",
+  "note": "",
+  "url": "https://www.news1.kr/politics/assembly/6400891"
+ },
+ {
+  "id": "t04",
+  "cat": "국회",
+  "org": "국회",
+  "time": "10:00",
+  "title": "과학기술정보방송통신위원회 전체회의",
+  "place": "본관 627호",
+  "rel": "",
+  "note": "",
+  "url": "https://www.newspim.com/news/view/20261228001122"
+ },
+ {
+  "id": "t05",
+  "cat": "국회",
+  "org": "국회",
+  "time": "14:00",
+  "title": "12월 임시국회 본회의",
+  "place": "본회의장",
+  "rel": "",
+  "note": "31일 일몰 법안 8건 처리 추진, 국민의힘 필리버스터 방침(뉴스1·헤럴드경제 12/27). 민주당 13시·국민의힘 11시 의원총회",
+  "url": "https://www.news1.kr/politics/assembly/6399139"
+ },
+ {
+  "id": "t06",
+  "cat": "부처",
+  "org": "농식품부",
+  "time": "06:00",
+  "title": "2027년 농식품 R&D 시행계획 통합공고 — 2,432억원, 신규과제 77개 225억원",
+  "place": "",
+  "rel": "정부 R&D",
+  "note": "피지컬 AI·유통 디지털화·농촌 재생에너지·고부가 식품기술, 1월부터 사업별 순차 공고",
+  "url": "https://www.news1.kr/economy/trend/6400515"
+ }
+]
