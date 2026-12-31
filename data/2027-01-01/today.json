@@ -1,0 +1,57 @@
+[
+ {
+  "id": "t01",
+  "cat": "대통령",
+  "org": "대통령",
+  "time": "",
+  "title": "2027년 신년사 발표",
+  "place": "",
+  "rel": "",
+  "note": "'함께 도약하는 K성장 시대' — 통합·포용 강조",
+  "url": "https://www.news1.kr/photos/8290304"
+ },
+ {
+  "id": "t02",
+  "cat": "총리",
+  "org": "총리",
+  "time": "",
+  "title": "2027년 신년사 발표",
+  "place": "",
+  "rel": "",
+  "note": "민생 개선·양극화 완화, 주거·일자리·금융 3대 민생 프로젝트 50조원",
+  "url": "https://www.khan.co.kr/article/202701010500011/"
+ },
+ {
+  "id": "t03",
+  "cat": "부처",
+  "org": "농식품부",
+  "time": "",
+  "title": "장관 신년사 — '농정 대전환 성과 체감되는 해'",
+  "place": "",
+  "rel": "식품정책",
+  "note": "농식품 수출 역대 최대·쌀값 안정 언급",
+  "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01098806648593456"
+ },
+ {
+  "id": "t04",
+  "cat": "부처",
+  "org": "기후에너지환경부",
+  "time": "",
+  "title": "공동주택 종이팩 분리배출제 시행·제1차 순환경제 기본계획 적용",
+  "place": "",
+  "rel": "포장재 규제",
+  "note": "페트병 재생원료 사용 목표 10%→15%(비건뉴스)",
+  "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795422"
+ },
+ {
+  "id": "t05",
+  "cat": "부처",
+  "org": "농식품부",
+  "time": "",
+  "title": "농식품 바우처 지원액 25% 인상·국산 수산물 추가 시행",
+  "place": "",
+  "rel": "식품정책",
+  "note": "4인 가구 월 12만5000원(뉴스핌 '2027 달라지는 것')",
+  "url": "https://www.newspim.com/news/view/20261230001103"
+ }
+]
